@@ -1,0 +1,12 @@
+{
+  "Settings": {
+    "title": "Settings",
+    "subtitle": "Manage your account preferences and settings",
+    "personal_info": "Personal information",
+    "account_info": "Account",
+    "privacy_policy": "Privacy policy",
+    "terms_of_service": "Terms of service",
+    "logout": "Log out",
+    "back": "Back"
+  }
+}

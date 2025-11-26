@@ -1,0 +1,38 @@
+{
+    "application": {
+        "title": "My Applications",
+        "subtitle": "Manage your applications and track their progress",
+        "loading": "Loading your applications...",
+        "error": "Error loading applications",
+        "retry": "Retry",
+        "no_applications": "No applications",
+        "no_applications_description": "You have not applied to any job offers yet",
+        "explore_offers": "Explore job offers",
+        "table": {
+            "offer": "Offer",
+            "application_date": "Application Date",
+            "contract_type": "Contract Type",
+            "salary": "Salary",
+            "actions": {
+                "title": "Actions",
+                "view": "View Offer",
+                "delete": {
+                    "title": "Delete",
+                    "confirm": "Do you want to confirm the withdrawal of your application?",
+                    "label": "Please enter a final message for the recruiter",
+                    "default": "I am not interested in this offer anymore, thank you for your time."
+                }
+            }
+        },
+        "status": {
+            "title": "Status",
+            "pending": "Pending",
+            "approved": "Approved",
+            "rejected": "Rejected",
+            "cancelled": "Cancelled",
+            "unknown": "Unknown"
+        },
+        "cancel": "Cancel",
+        "confirm": "Confirm"
+    }
+}

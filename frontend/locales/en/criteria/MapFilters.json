@@ -1,0 +1,16 @@
+{
+  "MapFilters": {
+    "title": "Filters",
+    "searchTitle": "Search Filters",
+    "sectorLabel": "Sector",
+    "sectorPlaceholder": "All sectors",
+    "contractTypeLabel": "Contract Type",
+    "contractTypePlaceholder": "All contracts",
+    "publicationDateLabel": "Publication Date",
+    "publicationDatePlaceholder": "All dates",
+    "distanceLabel": "Distance",
+    "clearAllButton": "Clear All",
+    "applyButton": "Apply",
+    "jobs": "Search jobs..."
+  }
+}

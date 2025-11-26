@@ -1,0 +1,39 @@
+{
+  "companyName": "LuxLogistics S.A.",
+  "companyRegistrationNumber": "B569874",
+  "companyWebsite": "https://www.luxlogistics.lu",
+  "companyAddress": "12 Rue du Commerce, L-3890 Foetz",
+  "companyLogo": "https://www.luxlogistics.lu/logo.png",
+
+  "contactRecruiterTitle": "Responsable entrepôt",
+  "recruiterFirstName": "Thierry",
+  "recruiterLastName": "Bourg",
+  "recruiterPhone": "+35226587890",
+
+  "title": "Cariste / Préparateur de commandes",
+  "description": "Chargement, déchargement et préparation des commandes dans un entrepôt logistique moderne.",
+  "numberOfPositions": 3,
+
+  "experienceRequired": 1,
+  "missionStartType": "IMMEDIATE",
+  "missionStartDate": "2025-10-28",
+  "contractType": "INTERIM",
+  "parentalLeaveReplacement": false,
+  "workLocation": "12 Rue du Commerce, L-3890 Foetz",
+  "workTimeType": "FULL_TIME",
+  "hoursPerWeek": 40,
+  "remarks": "Travail en équipe du lundi au samedi, primes d’équipe incluses.",
+
+  "qualifications": "Formation logistique ou expérience équivalente",
+  "certifications": "CACES 1-3-5 souhaité",
+  "training": "Formation interne aux procédures de sécurité",
+  "licenses": ["AUTO"],
+  "vehicleRequired": true,
+  "sectors": ["maintenance"],
+
+  "luxembourgishLevel": "A",
+  "germanLevel": "A",
+  "frenchLevel": "B",
+  "englishLevel": "A",
+  "otherLanguages": ""
+}

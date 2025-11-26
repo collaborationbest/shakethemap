@@ -1,0 +1,36 @@
+{
+  "recruiterOffers": {
+    "title": "Mes offres diffusées",
+    "subtitle": "Gérez toutes vos offres d'emploi",
+    "loading": "Chargement des offres...",
+    "error": "Erreur",
+    "no_offers": "Aucune offre créée pour le moment",
+    "no_offers_description": "Créez votre première offre d'emploi !",
+    "table": {
+      "offer": "Offre",
+      "company": "Entreprise",
+      "published_on": "Publié le",
+      "contract": "Contrat",
+      "status": "Statut",
+      "actions": "Actions"
+    },
+    "card": {
+      "company": "Entreprise:",
+      "contract": "Contrat:",
+      "published_on": "Publié le:",
+      "status": "Statut:"
+    },
+    "status": {
+      "active": "Active",
+      "paused": "En pause",
+      "expired": "Expirée",
+      "draft": "Brouillon"
+    },
+    "actions": {
+      "view_offer": "Voir l'offre",
+      "pause_offer": "Mettre en pause",
+      "resume_offer": "Réactiver"
+    },
+    "not_specified": "Non précisé"
+  }
+}

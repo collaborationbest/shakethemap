@@ -1,0 +1,136 @@
+{
+  "ClientDashboard": {
+    "small_label": "dashboard client",
+    "greeting": "Bonjour {name}",
+    "subtitle": "Découvrez les opportunités près de chez vous",
+    "placeholder_name": "[Prénom Nom]",
+    "search": {
+      "title": "Ma recherche",
+      "subtitle": "De nouvelles opportunités à côté de chez moi!",
+      "view_offers": "Voir les offres"
+    },
+    "applications": {
+      "title": "Mes Candidatures",
+      "view_all": "tout voir",
+      "view_offer": "Voir l'offre",
+      "error_title": "Erreur",
+      "empty_title": "Aucune candidature",
+      "empty_desc": "Vous n'avez pas encore postulé à d'offres"
+    },
+    "notifications": {
+      "title": "Mes notifications",
+      "view_all": "tout voir",
+      "error_title": "Erreur",
+      "empty_title": "Aucune notification",
+      "empty_desc": "Vous êtes à jour !",
+      "read_message": "Lire le message",
+      "see_more": "Voir plus"
+    },
+    "navigation": {
+      "title": "Mes accès",
+      "profile": "Mon profil candidat",
+      "search_criteria": "Mes critères de recherche",
+      "messages": "Ma messagerie",
+      "settings": "Mes paramètres"
+    },
+    "profile_progress": {
+      "percent_label": "de votre profil est complété !",
+      "description": "Avoir un profil complet vous permet dé obtenir plus de réponses lorsque vous contactez une entreprise proche de chez vous.",
+      "view_checklist": "Voir la checklist de mon profil",
+      "checklist_title": "Checklist pour compléter votre profil",
+      "loading": "Chargement...",
+      "complete_action": "Compléter"
+    },
+    "profile": {
+      "title": "Mon profil",
+      "loading": "Chargement...",
+      "placeholder_name": "Utilisateur",
+      "default_title": "Candidat",
+      "view_profile": "Voir le profil",
+      "view_public_profile": "Voir le profil public",
+      "edit_profile": "Modifier le profil",
+      "credits": "Crédits",
+      "role": "Rôle"
+    }
+  },
+  "RecruiterDashboard": {
+    "small_label": "dashboard recruteur",
+    "greeting": "Bonjour {name}",
+    "subtitle": "Découvrez les opportunités près de chez vous",
+    "placeholder_name": "[Prénom Nom]",
+    "search": {
+      "title": "Ma recherche",
+      "subtitle": "De nouveaux candidats à côté de chez moi!",
+      "view_candidates": "Voir les candidats"
+    },
+    "messages": {
+      "title": "Mes messages",
+      "view_all": "tout voir",
+      "error_title": "Erreur",
+      "empty_title": "Aucun nouveau message",
+      "loading": "Chargement des messages...",
+      "empty_desc": "Vous n'avez pas de nouveau message",
+      "read_message": "Lire le message",
+      "see_more": "Voir plus",
+      "user_placeholder": "Utilisateur",
+      "start_conversation": "Démarrer une conversation",
+      "no_message": "No message"
+    },
+    "offers": {
+      "title": "Mes offres",
+      "create_offer": "Créer une offre",
+      "no_offers": "Aucune offre créée pour le moment",
+      "create_offer_description": "Créez votre première offre d'emploi !",
+      "view_offer": "Voir l'offre",
+      "edit_offer": "Editer l'offre",
+      "view_applications": "Voir les candidatures",
+      "see_more": "Voir plus",
+      "error_title": "Erreur",
+      "error_description": "Erreur lors du chargement des offres",
+      "no_information": "Aucune information"
+    },
+    "notifications": {
+      "title": "Mes notifications",
+      "view_all": "tout voir",
+      "error_title": "Erreur",
+      "empty_title": "Aucune notification",
+      "empty_desc": "Vous êtes à jour !",
+      "read_message": "Lire le message",
+      "see_more": "Voir plus"
+    },
+    "navigation": {
+      "title": "Mes accès",
+      "profile": "Mon profil recruteur",
+      "messages": "Ma messagerie",
+      "offers": "Mes offres",
+      "settings": "Mes paramètres"
+    },
+    "credits": {
+      "title": "Mes crédits",
+      "view_all": "acheter des crédits supplémentaires",
+      "error_title": "Erreur",
+      "empty_title": "Aucun crédit",
+      "empty_desc": "Vous n'avez pas de crédits",
+      "toast_title": "Pour l'instant c'est gratuit !",
+      "toast_description": "Profitez de tous les crédits que vous voulez"
+    },
+    "profile_progress": {
+      "percent_label": "de votre profil est complété !",
+      "description": "Avoir un profil complet vous permet dé obtenir plus de réponses lorsque vous contactez une entreprise proche de chez vous.",
+      "view_checklist": "Voir la checklist de mon profil",
+      "checklist_title": "Checklist pour compléter votre profil",
+      "loading": "Chargement...",
+      "complete_action": "Compléter"
+    },
+    "profile": {
+      "title": "Mon profil",
+      "loading": "Chargement...",
+      "placeholder_name": "Utilisateur",
+      "default_title": "Candidat",
+      "view_profile": "Voir le profil",
+      "edit_profile": "Modifier le profil",
+      "credits": "Crédits",
+      "role": "Rôle"
+    }
+  }
+}

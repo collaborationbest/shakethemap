@@ -1,0 +1,39 @@
+{
+  "companyName": "CleanLux Services",
+  "companyRegistrationNumber": "B992341",
+  "companyWebsite": "https://www.cleanlux.lu",
+  "companyAddress": "7 Rue des Trois Cantons, L-8399 Windhof",
+  "companyLogo": "https://www.cleanlux.lu/logo.png",
+
+  "contactRecruiterTitle": "Chef d’équipe",
+  "recruiterFirstName": "Amandine",
+  "recruiterLastName": "Reckinger",
+  "recruiterPhone": "+35226587412",
+
+  "title": "Agent de nettoyage industriel",
+  "description": "Nettoyage de bureaux, ateliers et zones de production selon les normes d’hygiène et de sécurité.",
+  "numberOfPositions": 3,
+
+  "experienceRequired": 0,
+  "missionStartType": "IMMEDIATE",
+  "missionStartDate": "2025-10-28",
+  "contractType": "INTERIM",
+  "parentalLeaveReplacement": false,
+  "workLocation": "7 Rue des Trois Cantons, L-8399 Windhof",
+  "workTimeType": "FULL_TIME",
+  "hoursPerWeek": 40,
+  "remarks": "Travail en équipe tôt le matin ou en soirée.",
+
+  "qualifications": "Aucune formation requise",
+  "certifications": "Formation hygiène et sécurité (souhaitée)",
+  "training": "Formation interne aux produits d’entretien",
+  "licenses": ["AUTO"],
+  "vehicleRequired": true,
+  "sectors": ["maintenance"],
+
+  "luxembourgishLevel": "A",
+  "germanLevel": "A",
+  "frenchLevel": "B",
+  "englishLevel": "A",
+  "otherLanguages": ""
+}

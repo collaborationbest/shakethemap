@@ -1,0 +1,46 @@
+{
+  "CriteriaCategory": {
+    "sectors": [
+        {
+          "id": "food",
+          "title": "Food, catering and hospitality"
+        },
+        {
+          "id": "healthcare",
+          "title": "Healthcare and personal care"
+        },
+        {
+          "id": "fashion",
+          "title": "Fashion, crafts and communication"
+        },
+        {
+          "id": "mechanics",
+          "title": "Metallurgy, mechanics and automotive"
+        },
+        {
+          "id": "multimedia",
+          "title": "Multimedia, entertainment and miscellaneous"
+        },
+        {
+          "id": "construction",
+          "title": "Construction and public works"
+        },
+        {
+          "id": "maintenance",
+          "title": "Maintenance, upkeep and landscaping"
+        },
+        {
+          "id": "financial",
+          "title": "Financial services"
+        },
+        {
+          "id": "legal",
+          "title": "Legal and audit"
+        },
+        {
+          "id": "it",
+          "title": "IT"
+        }
+      ]
+  }
+}

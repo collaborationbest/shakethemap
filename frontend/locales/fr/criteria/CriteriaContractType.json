@@ -1,0 +1,18 @@
+{
+    "CriteriaContractType": {
+        "contractTypes": [
+        {
+        "id": "CDI",
+        "title": "CDI"
+        },
+        {
+        "id": "CDD",
+        "title": "CDD"
+        },
+        {
+        "id": "INTERIM",
+        "title": "Intérim"
+        }
+    ]
+    }
+}

@@ -1,0 +1,39 @@
+{
+  "companyName": "LuxMaintenance S.à r.l.",
+  "companyRegistrationNumber": "B456789",
+  "companyWebsite": "https://www.luxmaintenance.lu",
+  "companyAddress": "Rue de l’Innovation 7, L-1896 Kockelscheuer",
+  "companyLogo": "https://www.luxmaintenance.lu/logo.png",
+
+  "contactRecruiterTitle": "Coordinateur technique",
+  "recruiterFirstName": "Nicolas",
+  "recruiterLastName": "Rossi",
+  "recruiterPhone": "+35227851234",
+
+  "title": "Agent de maintenance industrielle",
+  "description": "Maintenance préventive et corrective sur lignes de production. Intervention sur équipements électriques et mécaniques.",
+  "numberOfPositions": 2,
+
+  "experienceRequired": 2,
+  "missionStartType": "IMMEDIATE",
+  "missionStartDate": "2025-11-02",
+  "contractType": "INTERIM",
+  "parentalLeaveReplacement": false,
+  "workLocation": "Rue de l’Innovation 7, L-1896 Kockelscheuer",
+  "workTimeType": "FULL_TIME",
+  "hoursPerWeek": 40,
+  "remarks": "Possibilité d’évolution vers un poste fixe après 6 mois",
+
+  "qualifications": "Bac professionnel en maintenance industrielle ou électrotechnique",
+  "certifications": "Habilitation électrique BR",
+  "training": "Formation sécurité et prévention des risques",
+  "licenses": ["AUTO"],
+  "vehicleRequired": true,
+  "sectors": ["maintenance"],
+
+  "luxembourgishLevel": "A",
+  "germanLevel": "A",
+  "frenchLevel": "C",
+  "englishLevel": "A",
+  "otherLanguages": ""
+}

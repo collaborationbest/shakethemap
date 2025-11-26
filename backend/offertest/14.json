@@ -1,0 +1,39 @@
+{
+  "companyName": "CleanLux Services",
+  "companyRegistrationNumber": "B901234",
+  "companyWebsite": "https://www.cleanlux.lu",
+  "companyAddress": "15 Rue de Strasbourg, L-2561 Luxembourg",
+  "companyLogo": "https://www.cleanlux.lu/logo.png",
+
+  "contactRecruiterTitle": "Responsable de secteur",
+  "recruiterFirstName": "Isabelle",
+  "recruiterLastName": "Thill",
+  "recruiterPhone": "+35228789021",
+
+  "title": "Agent de nettoyage industriel",
+  "description": "Nettoyage de locaux professionnels, usines et entrepôts selon les normes d’hygiène en vigueur.",
+  "numberOfPositions": 6,
+
+  "experienceRequired": 0,
+  "missionStartType": "IMMEDIATE",
+  "missionStartDate": "2025-10-28",
+  "contractType": "INTERIM",
+  "parentalLeaveReplacement": false,
+  "workLocation": "15 Rue de Strasbourg, L-2561 Luxembourg",
+  "workTimeType": "FULL_TIME",
+  "hoursPerWeek": 40,
+  "remarks": "Horaires décalés possibles, véhicule recommandé.",
+
+  "qualifications": "Aucune exigence particulière",
+  "certifications": "Formation sécurité et produits chimiques (atout)",
+  "training": "Formation interne aux procédures de nettoyage industriel",
+  "licenses": ["AUTO"],
+  "vehicleRequired": true,
+  "sectors": ["maintenance"],
+
+  "luxembourgishLevel": "A",
+  "germanLevel": "A",
+  "frenchLevel": "B",
+  "englishLevel": "A",
+  "otherLanguages": ""
+}

@@ -1,0 +1,19 @@
+{
+  "Layout": {
+    "NavbarPublic": {
+      "logo-alt": "Logo ShakeTheMap",
+      "employer-space": "Espace entreprise",
+      "view-offers": "Voir les offres",
+      "open-main-menu": "Ouvrir le menu principal",
+      "close-main-menu": "Fermer le menu principal"
+    },
+    "NavbarEmployee": {
+      "dashboard": "Dashboard",
+      "profile": "Mon profil candidat",
+      "applications": "Mes candidatures",
+      "alerts": "Mes alertes",
+      "view_offers": "Voir les offres",
+      "logo_alt": "Logo entreprise"
+    }
+  }
+}

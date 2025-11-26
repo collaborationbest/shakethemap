@@ -1,0 +1,39 @@
+{
+  "companyName": "Garage Muller",
+  "companyRegistrationNumber": "B207654",
+  "companyWebsite": "https://www.garage-muller.lu",
+  "companyAddress": "42 Rue de Hollerich, L-1740 Luxembourg",
+  "companyLogo": "https://www.garage-muller.lu/logo.png",
+
+  "contactRecruiterTitle": "Responsable atelier",
+  "recruiterFirstName": "Luc",
+  "recruiterLastName": "Weber",
+  "recruiterPhone": "+35244112233",
+
+  "title": "Mécanicien poids lourds",
+  "description": "Entretien, diagnostic et réparation de camions et bus. Poste à pourvoir rapidement en intérim avec possibilité de CDI.",
+  "numberOfPositions": 2,
+
+  "experienceRequired": 3,
+  "missionStartType": "IMMEDIATE",
+  "missionStartDate": "2025-10-28",
+  "contractType": "INTERIM",
+  "parentalLeaveReplacement": false,
+  "workLocation": "42 Rue de Hollerich, L-1740 Luxembourg",
+  "workTimeType": "FULL_TIME",
+  "hoursPerWeek": 40,
+  "remarks": "Prime de panier et heures supplémentaires possibles",
+
+  "qualifications": "CAP ou Bac Pro en mécanique automobile",
+  "certifications": "Permis C apprécié",
+  "training": "Formation continue sur les nouveaux moteurs",
+  "licenses": ["AUTO", "TRUCK"],
+  "vehicleRequired": false,
+  "sectors": ["mechanics"],
+
+  "luxembourgishLevel": "A",
+  "germanLevel": "B",
+  "frenchLevel": "C",
+  "englishLevel": "A",
+  "otherLanguages": ""
+}

@@ -1,0 +1,21 @@
+{
+  "DateField": {
+    "months": [
+      "Janvier",
+      "Février",
+      "Mars",
+      "Avril",
+      "Mai",
+      "Juin",
+      "Juillet",
+      "Août",
+      "Septembre",
+      "Octobre",
+      "Novembre",
+      "Décembre"
+    ],
+    "day": "Jour",
+    "month": "Mois",
+    "year": "Année"
+  }
+}

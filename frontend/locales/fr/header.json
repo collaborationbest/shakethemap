@@ -1,0 +1,24 @@
+{
+  "header": {
+    "view-offers": "Voir les offres",
+    "my-candidate-space": "Mon espace candidat",
+    "view-candidates-nearby": "Voir les candidats à proximité",
+    "credits": "crédits",
+    "home": "Accueil",
+    "about": "À propos",
+    "faq": "FAQ",
+    "enterprise": "Espace entreprise",
+    "dashboard": "Dashboard",
+    "my-offers": "Mes offres diffusées",
+    "my-credits": "Mes crédits",
+    "my-criteria": "Mes critères",
+    "my-messages": "Ma messagerie",
+    "my-settings": "Mes paramètres",
+    "my-candidate-profile": "Mon profil candidat",
+    "my-applications": "Mes candidatures",
+    "my-company-profile": "Mon profil entreprise",
+    "logout": "Se déconnecter",
+    "login": "Connexion",
+    "open-menu": "Ouvrir le menu"
+  }
+}

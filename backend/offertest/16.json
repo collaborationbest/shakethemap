@@ -1,0 +1,39 @@
+{
+  "companyName": "LuxStock Logistics",
+  "companyRegistrationNumber": "B707777",
+  "companyWebsite": "https://www.luxstock.lu",
+  "companyAddress": "19 Rue de la Chapelle, L-8017 Strassen",
+  "companyLogo": "https://www.luxstock.lu/logo.png",
+
+  "contactRecruiterTitle": "Chef d’entrepôt",
+  "recruiterFirstName": "Laura",
+  "recruiterLastName": "Reuter",
+  "recruiterPhone": "+35227451122",
+
+  "title": "Manutentionnaire",
+  "description": "Chargement, déchargement et rangement de marchandises dans l’entrepôt. Utilisation de transpalette manuel.",
+  "numberOfPositions": 5,
+
+  "experienceRequired": 0,
+  "missionStartType": "IMMEDIATE",
+  "missionStartDate": "2025-10-30",
+  "contractType": "INTERIM",
+  "parentalLeaveReplacement": false,
+  "workLocation": "19 Rue de la Chapelle, L-8017 Strassen",
+  "workTimeType": "FULL_TIME",
+  "hoursPerWeek": 40,
+  "remarks": "Horaires de jour, ambiance d’équipe conviviale.",
+
+  "qualifications": "Aucune formation requise",
+  "certifications": "Formation sécurité logistique (souhaitée)",
+  "training": "Formation interne sécurité manutention",
+  "licenses": [],
+  "vehicleRequired": true,
+  "sectors": ["maintenance"],
+
+  "luxembourgishLevel": "A",
+  "germanLevel": "A",
+  "frenchLevel": "B",
+  "englishLevel": "A",
+  "otherLanguages": ""
+}

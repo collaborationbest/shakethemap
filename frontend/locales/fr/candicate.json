@@ -1,0 +1,38 @@
+{
+    "application": {
+        "title": "Mes candidatures",
+        "subtitle": "Gérez vos candidatures et suivez leur progression",
+        "loading": "Chargement de vos candidatures...",
+        "error": "Erreur lors du chargement",
+        "retry": "Réessayer",
+        "no_applications": "Aucune candidature",
+        "no_applications_description": "Vous n'avez pas encore postulé à d'offres d'emploi",
+        "explore_offers": "Découvrir les offres",
+        "table": {
+            "offer": "Offre",
+            "application_date": "Date de candidature",
+            "contract_type": "Type de contrat",
+            "salary": "Salaire",
+            "actions": {
+                "title": "Actions",
+                "view": "Voir l'offre",
+                "delete": {
+                    "title": "Supprimer",
+                    "confirm": "Souhaitez-vous confirmer le retrait de votre candidature?",
+                    "label": "Veuillez saisir un message final à l’attention du recruteur.",
+                    "default": "Je ne suis plus intéressé par cette offre, merci pour votre temps."
+                }
+            }
+        },
+        "status": {
+            "title": "Statut",
+            "pending": "En attente",
+            "approved": "Approuvée",
+            "rejected": "Refusée",
+            "cancelled": "Annulée",
+            "unknown": "Inconnu"
+        },
+        "cancel": "Annuler",
+        "confirm": "Confirmer"
+    }
+}

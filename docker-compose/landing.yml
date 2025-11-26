@@ -1,0 +1,9 @@
+version: '3.8'
+
+services:
+  shakethemap-landing:
+    image: guillaumeschaffer/shakethemap-frontend:landing
+    ports:
+      - '3101:3000' 
+    env_file:
+      - ../.env.staging

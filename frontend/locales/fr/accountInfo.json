@@ -1,0 +1,28 @@
+{
+  "AccountInfo": {
+    "title": "Mon compte",
+    "subtitle": "Gérez votre email et mot de passe",
+    "email_section_title": "Adresse email",
+    "email_label": "Email",
+    "email_send_in_progress": "Envoi...",
+    "email_request_button": "Demander le changement d'email",
+    "email_sent_title": "Email envoyé",
+    "email_sent_description": "Un email de vérification a été envoyé à votre nouvelle adresse. Cliquez sur le lien pour confirmer le changement.",
+    "password_section_title": "Mot de passe",
+    "new_password_label": "Nouveau mot de passe",
+    "confirm_password_label": "Confirmer le mot de passe",
+    "change_password_button": "Modifier le mot de passe",
+    "changing_password": "Modification...",
+    "password_success_message": "Mot de passe modifié avec succès",
+    "loading": "Chargement...",
+    "error_title": "Erreur",
+    "error_loading": "Impossible de charger vos informations",
+    "error_generic": "Une erreur est survenue",
+    "error_email_send": "Impossible d'envoyer l'email de vérification",
+    "error_password_update": "Impossible de modifier votre mot de passe",
+    "validation_email_required": "Veuillez saisir un nouvel email",
+    "validation_password_fields": "Veuillez remplir tous les champs du mot de passe",
+    "validation_password_mismatch": "Les mots de passe ne correspondent pas",
+    "validation_password_too_short": "Le mot de passe doit contenir au moins 8 caractères"
+  }
+}

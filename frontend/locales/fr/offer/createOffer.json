@@ -1,0 +1,206 @@
+{
+  "createOffer": {
+    "companyName": {
+      "label": "Nom de l'entreprise",
+      "placeholder": "Nom de l'entreprise"
+    },
+    "companyRegistrationNumber": {
+      "label": "Numéro d'enregistrement",
+      "placeholder": "SIRET, TVA, etc."
+    },
+    "companyWebsite": {
+      "label": "Site web",
+      "placeholder": "https://www.votre-entreprise.com"
+    },
+    "companyAddress": {
+      "label": "Adresse",
+      "placeholder": "Rue et numéro"
+    },
+    "companyLogo": {
+      "label": "Logo",
+      "placeholder": "Logo"
+    },
+    "companyLogoHelp": {
+      "label": "Aide logo",
+      "placeholder": "Formats acceptés : JPG, PNG (max 2MB)"
+    },
+    "contactRecruiterTitle": {
+      "label": "Titre du contact recruteur",
+      "placeholder": "Titre du contact recruteur"
+    },
+    "recruiterFirstName": {
+      "label": "Prénom du recruteur",
+      "placeholder": "Jean"
+    },
+    "recruiterLastName": {
+      "label": "Nom du recruteur",
+      "placeholder": "Dupont"
+    },
+    "recruiterPhone": {
+      "label": "Téléphone du recruteur",
+      "placeholder": "+352 12 34 56 78"
+    },
+    "title": {
+      "label": "Intitulé du poste",
+      "placeholder": "Intitulé du poste"
+    },
+    "numberOfPositions": {
+      "label": "Nombre de postes",
+      "placeholder": "1"
+    },
+    "description": {
+      "label": "Description du poste",
+      "placeholder": "Description du poste"
+    },
+    "sectors": {
+      "label": "Secteurs d'activité",
+      "help": "Choisissez les secteurs d'activités qui correspondent à votre offre"
+    },
+    "experienceRequired": {
+      "label": "Expérience requise",
+      "placeholder": "Expérience requise"
+    },
+    "missionStartType": {
+      "label": "Type de début de mission",
+      "placeholder": "Type de début de mission",
+      "options": {
+        "IMMEDIATE": "Immédiat",
+        "SPECIFIC_DATE": "Date spécifique"
+      }
+    },
+    "missionStartDate": {
+      "label": "Date de début de mission",
+      "placeholder": "Date de début de mission"
+    },
+    "contractType": {
+      "label": "Type de contrat",
+      "placeholder": "Type de contrat",
+      "options": {
+        "CDI": "CDI",
+        "CDD": "CDD",
+        "INTERIM": "Intérim"
+      }
+    },
+    "parentalLeaveReplacement": {
+      "label": "Remplacement congé parental",
+      "placeholder": "Remplacement congé parental"
+    },
+    "workLocation": {
+      "label": "Lieu de travail",
+      "placeholder": "Lieu de travail"
+    },
+    "workTimeType": {
+      "label": "Type de temps de travail",
+      "placeholder": "Type de temps de travail",
+      "options": {
+        "FULL_TIME": "Temps plein",
+        "PART_TIME": "Temps partiel",
+        "TO_BE_DEFINED": "À définir"
+      }
+    },
+    "hoursPerWeek": {
+      "label": "Heures par semaine",
+      "placeholder": "Heures par semaine"
+    },
+    "remarks": {
+      "label": "Remarques",
+      "placeholder": "Remarques"
+    },
+    "qualifications": {
+      "label": "Qualifications",
+      "placeholder": "Qualifications"
+    },
+    "certifications": {
+      "label": "Certifications",
+      "placeholder": "Certifications"
+    },
+    "training": {
+      "label": "Formation",
+      "placeholder": "Formation"
+    },
+    "vehicleRequired": {
+      "label": "Véhicule requis",
+      "placeholder": "Véhicule requis"
+    },
+    "licenses": {
+      "label": "Licenses",
+      "placeholder": "Licenses",
+      "options": {
+        "CAR": "Voiture",
+        "TRUCK": "Camion",
+        "MOTORCYCLE": "Moto",
+        "OTHER": "Autre"
+      }
+    },
+    "luxembourgishLevel": {
+      "label": "Niveau luxembourgeois",
+      "placeholder": "Niveau luxembourgeois"
+    },
+    "germanLevel": {
+      "label": "Niveau allemand",
+      "placeholder": "Niveau allemand"
+    },
+    "frenchLevel": {
+      "label": "Niveau français",
+      "placeholder": "Niveau français"
+    },
+    "englishLevel": {
+      "label": "Niveau anglais",
+      "placeholder": "Niveau anglais"
+    },
+    "otherLanguages": {
+      "label": "Autres langues",
+      "placeholder": "Autres langues"
+    },
+    "languageLevelOptions": {
+      "NA": "NA",
+      "A": "A",
+      "B": "B",
+      "C": "C"
+    },
+    "step1": {
+      "title": "Informations de l'entreprise",
+      "description": "Renseignez les informations de votre entreprise pour commencer"
+    },
+    "step2": {
+      "title": "Contact recruteur",
+      "description": "Renseignez les informations de votre contact recruteur"
+    },
+    "step3": {
+      "title": "Description du poste",
+      "description": "Renseignez les détails du poste à pourvoir"
+    },
+    "step4": {
+      "title": "Conditions",
+      "description": "Renseignez les conditions de travail"
+    },
+    "step5": {
+      "title": "Compétences",
+      "description": "Renseignez les compétences requises"
+    },
+    "step6": {
+      "title": "Langues",
+      "description": "Renseignez les niveaux de langues requis"
+    },
+    "step7": {
+      "title": "Confirmation",
+      "description": "Vérifiez et confirmez votre offre"
+    },
+    "recap": {
+      "title": "Récapitulatif",
+      "description": "Vérifiez toutes les informations avant publication",
+      "noData": "Aucune donnée renseignée",
+      "formComplete": "Formulaire complet",
+      "formCompleteDescription": "Toutes les informations ont été renseignées. Vous pouvez maintenant soumettre votre offre."
+    },
+    "descriptionForm": "et parlez avec les candidats !",
+    "titleForm": "Créez votre offre",
+    "previous": "Précédent",
+    "next": "Suivant",
+    "step": "Étape",
+    "of": "sur",
+    "submission": "Soumission",
+    "submit": "Confirmer",
+    "submitting": "Enregistrement..."
+  }
+}

@@ -1,0 +1,231 @@
+{
+  "createOffer": {
+    "companyName": {
+      "label": "Company name",
+      "placeholder": "Name of the company name"
+    },
+    "companyRegistrationNumber": {
+      "label": "Registration number",
+      "placeholder": "SIRET, TVA, etc."
+    },
+    "companyWebsite": {
+      "label": "Website",
+      "placeholder": "https://www.your-company.com"
+    },
+    "companyAddress": {
+      "label": "Address",
+      "placeholder": "Street and number"
+    },
+    "companyLogo": {
+      "label": "Logo",
+      "placeholder": "Logo"
+    },
+    "companyLogoHelp": {
+      "label": "Logo help",
+      "placeholder": "Accepted format: JPG, PNG (max 2MB)"
+    },
+    "contactRecruiterTitle": {
+      "label": "Contact recruiter title",
+      "placeholder": "Contact recruiter title"
+    },
+    "sectors": {
+      "label": "Sectors",
+      "help": "Choose the sectors that correspond to your offer"
+    },
+
+    "recruiterFirstName": {
+      "label": "Recruiter first name",
+      "placeholder": "John"
+    },
+    "recruiterLastName": {
+      "label": "Recruiter last name",
+      "placeholder": "Doe"
+    },
+    "recruiterPhone": {
+      "label": "Recruiter phone",
+      "placeholder": "+352 12 34 56 78"
+    },
+    "title": {
+      "label": "Job title",
+      "placeholder": "Job title"
+    },
+    "numberOfPositions": {
+      "label": "Number of positions",
+      "placeholder": "1"
+    },
+    "description": {
+      "label": "Job description",
+      "placeholder": "Job description"
+    },
+    "experienceRequired": {
+      "label": "Experience required",
+      "placeholder": "Experience required"
+    },
+    "missionStartType": {
+      "label": "Mission start type",
+      "placeholder": "Mission start type",
+      "options": {
+        "IMMEDIATE": "Immediate",
+        "SPECIFIC_DATE": "Specific date"
+      }
+    },
+    "missionStartDate": {
+      "label": "Mission start date",
+      "placeholder": "Mission start date"
+    },
+    "contractType": {
+      "label": "Contract type",
+      "placeholder": "Contract type",
+      "options": {
+        "CDI": "CDI",
+        "CDD": "CDD",
+        "INTERIM": "Interim"
+      }
+    },
+    "parentalLeaveReplacement": {
+      "label": "Parental leave replacement",
+      "placeholder": "Parental leave replacement"
+    },
+    "workLocation": {
+      "label": "Work location",
+      "placeholder": "Work location"
+    },
+    "workTimeType": {
+      "label": "Work time type",
+      "placeholder": "Work time type",
+      "options": {
+        "FULL_TIME": "Full time",
+        "PART_TIME": "Part time",
+        "TO_BE_DEFINED": "To be defined"
+      }
+    },
+    "hoursPerWeek": {
+      "label": "Hours per week",
+      "placeholder": "Hours per week"
+    },
+    "remarks": {
+      "label": "Remarks",
+      "placeholder": "Remarks"
+    },
+    "qualifications": {
+      "label": "Qualifications",
+      "placeholder": "Qualifications"
+    },
+    "certifications": {
+      "label": "Certifications",
+      "placeholder": "Certifications"
+    },
+    "training": {
+      "label": "Training",
+      "placeholder": "Training"
+    },
+    "vehicleRequired": {
+      "label": "Vehicle required",
+      "placeholder": "Vehicle required"
+    },
+    "licenses": {
+      "label": "Licenses",
+      "placeholder": "Licenses",
+      "options": {
+        "CAR": "Car",
+        "TRUCK": "Truck",
+        "MOTORCYCLE": "Motorcycle",
+        "OTHER": "Other"
+      }
+    },
+    "luxembourgishLevel": {
+      "label": "Luxembourgish level",
+      "placeholder": "Luxembourgish level",
+      "options": {
+        "A": "A - basic level",
+        "B": "B - good level",
+        "C": "C - very good level",
+        "NA": "NA"
+      }
+    },
+    "germanLevel": {
+      "label": "German level",
+      "placeholder": "German level",
+      "options": {
+        "A": "A - basic level",
+        "B": "B - good level",
+        "C": "C",
+        "NA": "NA"
+      }
+    },
+    "frenchLevel": {
+      "label": "French level",
+      "placeholder": "French level",
+      "options": {
+        "A": "A - basic level",
+        "B": "B - good level",
+        "C": "C - very good level",
+        "NA": "NA"
+      }
+    },
+    "englishLevel": {
+      "label": "English level",
+      "placeholder": "English level",
+      "options": {
+        "A": "A - basic level",
+        "B": "B - good  level",
+        "C": "C - very good level",
+        "NA": "NA"
+      }
+    },
+    "otherLanguages": {
+      "label": "Other languages",
+      "placeholder": "Other languages"
+    },
+    "languageLevelOptions": {
+      "NA": "NA",
+      "A": "A - basic",
+      "B": "B - good",
+      "C": "C - very good"
+    },
+    "step1": {
+      "title": "Company information",
+      "description": "Provide your company's details"
+    },
+    "step2": {
+      "title": "Recruiter contact",
+      "description": "Provide your recruiter's details"
+    },
+    "step3": {
+      "title": "Job description",
+      "description": "Provide your job's details"
+    },
+    "step4": {
+      "title": "Conditions",
+      "description": "Provide the conditions of the job"
+    },
+    "step5": {
+      "title": "Skills",
+      "description": "Provide the skills needed for the job"
+    },
+    "step6": {
+      "title": "Languages",
+      "description": "Provide the languages needed for the job"
+    },
+    "step7": {
+      "title": "Confirmation",
+      "description": "Confirm your offer"
+    },
+    "recap": {
+      "title": "Summary",
+      "description": "Review all information before publication",
+      "noData": "No data provided",
+      "formComplete": "Form completed!",
+      "formCompleteDescription": "All information has been provided. You can now submit your offer."
+    },
+    "descriptionForm": "and talk with candidates !",
+    "titleForm": "Create your offer",
+    "previous": "Previous",
+    "next": "Next",
+    "step": "Step",
+    "of": "of",
+    "submission": "Submission",
+    "submit": "Submit",
+    "submitting": "Submitting..."
+  }
+}

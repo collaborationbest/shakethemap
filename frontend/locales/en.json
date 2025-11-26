@@ -1,0 +1,488 @@
+{
+  "Layout": {
+    "NavbarPublic": {
+      "logo-alt": "ShakeTheMap logo",
+      "employer-space": "Employer area",
+      "view-offers": "See offers",
+      "open-main-menu": "Open main menu",
+      "close-main-menu": "Close main menu"
+    }
+  },
+  "MapPage": {
+    "loading": {
+      "map": "Loading map...",
+      "offers": "Loading offers..."
+    },
+    "location": {
+      "geolocation_not_supported": "Geolocation is not supported by your browser",
+      "generic_error": "Error getting your position",
+      "permission_denied": "Geolocation access denied",
+      "position_unavailable": "Position unavailable",
+      "timeout": "Request timed out"
+    },
+    "search_in_this_area": "Search in this area ({count})",
+    "LocationConfirmModal": {
+      "title": "Confirm new position",
+      "description": "Do you want to set this new position as your location?",
+      "cancel": "Cancel",
+      "confirm": "Confirm"
+    },
+    "MapControls": {
+      "placeholder_search": "Search...",
+      "center_title": "Center on my location",
+      "locate_title": "Locate my position"
+    },
+    "OffersList": {
+      "title": "Offers list",
+      "empty_title": "No offers visible in this area",
+      "empty_desc": "Move or zoom the map to see more offers",
+      "contract_default": "Contract",
+      "no_description": "No description available",
+      "view_offer": "View offer"
+    },
+    "OfferDetail": {
+      "title": "Offer details",
+      "published": "Published {date}",
+      "contract_default": "Contract",
+      "description_title": "Job description",
+      "no_description": "No description available",
+      "view_full_offer": "View full offer"
+    },
+    "InteractiveMap": {
+      "your_position": "Your position",
+      "hold_and_drag": "Hold and drag to move"
+    }
+  },
+  "Homepage": {
+    "HeroSectionCandidate": {
+      "title-main": "Jobs in Luxembourg",
+      "title-extra": "near you or along your route",
+      "description": "Browse the map, find a job in Luxembourg, even without a diploma, complete your profile and contact recruiters directly",
+      "input-placeholder": "Enter your email",
+      "button-find-job": "Find a job",
+      "button-loading": "Loading...",
+      "success-message": "✓ Thanks! We'll notify you when the app launches.",
+      "waiting-list-text": "join the waiting list, you'll be notified when the app launches",
+      "error-generic": "An error occurred. Please try again.",
+      "error-add-waiting-list": "Error adding to the waiting list"
+    },
+    "HeroSectionPro": {
+      "title-main": "Post your offer, it's free!",
+      "description": "Fill out the form, check the map and chat with candidates near you",
+      "input-placeholder": "Enter your email",
+      "button-label": "Learn more",
+      "button-loading": "Loading...",
+      "success-message": "✓ Thanks! We'll notify you when the app launches.",
+      "waiting-list-text": "Join the waiting list, you'll be notified when the app launches",
+      "error-generic": "An error occurred. Please try again.",
+      "error-add-waiting-list": "Error adding to the waiting list"
+    },
+    "OfferSection": {
+      "title-small": "Create your job offer",
+      "title-large": "Create your job offer in a few clicks",
+      "desc-small": "Quickly publish your job offers in Luxembourg with our AI-assisted generator.",
+      "desc-large": "Quickly publish your job offers in Luxembourg with our AI-assisted generator. In a few clicks you can write a clear and professional listing tailored to your sector (bakery, catering, retail, crafts…). Your offer appears immediately on the interactive map to attract candidates near you and boost your local visibility.",
+      "button-create": "Create my offer",
+      "img-alt-1": "Job creation interface 1",
+      "img-alt-2": "Job creation interface 2",
+      "img-alt-3": "Job creation interface 3"
+    },
+    "ChatProSection": {
+      "title-small": "Chat directly with your candidates",
+      "title-large": "Chat directly with your candidates using instant messaging",
+      "desc-small": "Simplify your hiring with our integrated messaging system.",
+      "desc-large": "Simplify your hiring with our integrated messaging system. Chat directly with candidates in Luxembourg, answer their questions in real time and track every application from a single place. You can filter listings, open targeted conversations and archive those that are no longer a priority. Fast, clear communication that speeds up hiring and helps you connect with the right profiles.",
+      "img-alt-main": "Professional chat interface",
+      "img-alt-2": "Professional chat interface 2",
+      "img-alt-pers-2": "Candidate 2",
+      "img-alt-pers-3": "Candidate 3",
+      "button-create-account": "Create my account"
+    },
+    "FindYourCandidateSection": {
+      "title-small": "Find candidates near you",
+      "title-large": "Find candidates near you",
+      "desc-small": "With ShakeTheMap, instantly see available candidates around your business.",
+      "desc-large": "With ShakeTheMap, instantly see available candidates around your business. Our interactive map helps you identify qualified profiles nearby, whether bakers, servers, salespeople or other essential trades. Save time in hiring by contacting motivated candidates who are geographically close to your premises.",
+      "img-alt-map": "Map of available candidates",
+      "img-alt-pers-1": "Candidate 1",
+      "img-alt-pers-2": "Candidate 2",
+      "img-alt-pers-3": "Candidate 3",
+      "button-find-candidates": "Find candidates"
+    },
+    "MapSectionCandidate": {
+      "button-text": "See offers",
+      "button-map": "See the map",
+      "image-alt": "Interactive map of job offers for candidates",
+      "description-mobile": "Quickly access job offers available in Luxembourg with our interactive map.",
+      "description-desktop": "Quickly access job offers available in Luxembourg with our interactive map. View opportunities near you across various sectors: food, catering, hospitality, healthcare, personal services and more. By clicking on the map, discover listings that match your profile and apply directly to local companies that are hiring."
+    },
+    "SectorsSection": {
+      "title-mobile": "Find a job in your field",
+      "title-desktop": "Find a job in your sector in Luxembourg and the greater region",
+      "subtitle-mobile": "Easily access job offers across all categories of craft and local trades.",
+      "subtitle-desktop": "Easily access job offers across all categories of craft and local trades: food, catering, hospitality, healthcare, personal care, fashion, construction, mechanics, automotive, multimedia, entertainment, landscaping and more. With ShakeTheMap, you can search for roles matching your experience and apply directly to local companies that are hiring.",
+      "see-offers": "See offers",
+      "sectors": [
+        {
+          "id": 1,
+          "title": "Food, catering and hospitality"
+        },
+        {
+          "id": 2,
+          "title": "Healthcare and personal care"
+        },
+        {
+          "id": 3,
+          "title": "Fashion, crafts and communication"
+        },
+        {
+          "id": 4,
+          "title": "Metallurgy, mechanics and automotive"
+        },
+        {
+          "id": 5,
+          "title": "Multimedia, entertainment and miscellaneous"
+        },
+        {
+          "id": 6,
+          "title": "Construction and public works"
+        },
+        {
+          "id": 7,
+          "title": "Maintenance, upkeep and landscaping"
+        }
+      ]
+    },
+    "ChatSection": {
+      "title": "Chat in real time with recruiters",
+      "description-mobile": "Apply online and message recruiters directly with our instant chat.",
+      "description-desktop": "Apply online and message recruiters directly with our instant chat. As a candidate in Luxembourg, you can reply to listings, ask questions and schedule interviews in just a few messages. Our system alerts you when a new offer matches your search so you don't miss nearby job opportunities.",
+      "button-signup": "Sign up",
+      "image-alt": "Chat interface with recruiters",
+      "alert-1-alt": "Chat alert 1",
+      "alert-2-alt": "Chat alert 2"
+    },
+    "SharedFaqSection": {
+      "title": "Frequently asked questions",
+      "faqs": {
+        "faq-1": {
+          "question": "Is ShakeTheMap free?",
+          "answer": "For job seekers in Luxembourg or the border area, the service is completely free. You can browse jobs, message employers directly and find work without fees. Employers can post offers at an affordable price adapted to the field. No hidden costs."
+        },
+        "faq-2": {
+          "question": "Do I need to create an account to use ShakeTheMap?",
+          "answer": "Yes, creating an account is required to access all features: view job offers, apply, and message employers. Registration is simple, quick and without obligation."
+        },
+        "faq-3": {
+          "question": "Do I need a CV to apply?",
+          "answer": "No. ShakeTheMap prioritizes direct contact to find a job quickly. To apply, simply have a completed profile on the platform and send a message via the integrated messaging."
+        },
+        "faq-4": {
+          "question": "How does the AI on ShakeTheMap work?",
+          "answer": "ShakeTheMap includes an intelligent assistant that helps you write an offer or a profile in a few clicks, whether you are an employer or a candidate. This saves time and increases the chances of relevant contacts."
+        },
+        "faq-5": {
+          "question": "What contract types are available on ShakeTheMap?",
+          "answer": "All formats: full-time, part-time, short assignments, replacements or long-term positions. The offer adapts to your availability and needs."
+        },
+        "faq-6": {
+          "question": "Can I use the platform if I live across the border?",
+          "answer": "Yes. Whether you live in France, Belgium or Germany, you can search for jobs in the border area and find offers in Luxembourg using the interactive map."
+        },
+        "faq-7": {
+          "question": "In which sectors is ShakeTheMap active?",
+          "answer": "The platform focuses on field and local jobs: catering, retail, trades, logistics, cleaning, construction, etc., and is gradually opening to other sectors."
+        },
+        "faq-8": {
+          "question": "How are matches made?",
+          "answer": "Each offer is clickable: with one click you can start a conversation via instant messaging and exchange directly with the employer."
+        },
+        "faq-9": {
+          "question": "Is there any commitment when signing up?",
+          "answer": "No. Registration is free, with no subscription or commitment. You can try the platform at your own pace."
+        },
+        "faq-10": {
+          "question": "What should I do if I encounter a problem on the platform?",
+          "answer": "Support is available from your user area: you can contact us for any questions or reports."
+        },
+        "faq-11": {
+          "question": "How do I find a job near me with ShakeTheMap?",
+          "answer": "Enable geolocation or specify a search area: the map displays offers in real time and you can filter, apply or contact the employer."
+        },
+        "faq-12": {
+          "question": "Do companies respond to applications?",
+          "answer": "Yes, employers receive messages and can respond quickly via ShakeTheMap messaging."
+        }
+      }
+    },
+    "Footer": {
+      "logo-alt": "ShakeTheMap",
+      "description": "ShakeTheMap offers geolocalized matching that connects local employers and nearby candidates in real time.",
+      "contactTitle": "Contact",
+      "phone": "04 56 68 76 29",
+      "email": "contact@shakethemap.com",
+      "socialTitle": "Social networks",
+      "socialPlaceholder": "Coming soon",
+      "candidateTitle": "Candidate",
+      "candidateDashboard": "My candidate space",
+      "candidateMap": "Find jobs nearby",
+      "recruiterTitle": "Recruiter",
+      "recruiterEmployerSpace": "Employer area",
+      "recruiterCreateOffer": "Post an offer"
+    }
+  },
+  "Auth": {
+    "Login": {
+      "title": "Sign in",
+      "description": "Enter your login details.",
+      "googleButton": "Sign in with Google",
+      "or": "Or",
+      "emailLabel": "Email",
+      "emailPlaceholder": "example@email.com",
+      "emailRequired": "Email is required",
+      "emailInvalid": "Invalid email",
+      "passwordLabel": "Password",
+      "passwordRequired": "Password is required",
+      "forgotPassword": "Forgot password?",
+      "submit": "Access my account",
+      "submitLoading": "Signing in...",
+      "noAccount": "Don't have an account yet?",
+      "signup": "Sign up"
+    },
+    "ForgotPassword": {
+      "successTitle": "Email sent!",
+      "successDescription": "If your email exists in our database, you'll receive a recovery link within a few minutes.",
+      "backToLogin": "Back to login",
+      "title": "Forgot password",
+      "description": "Enter your email address and we'll send you a link to reset your password.",
+      "emailLabel": "Email",
+      "emailPlaceholder": "example@email.com",
+      "emailRequired": "Email is required",
+      "emailInvalid": "Invalid email address",
+      "send": "Send link",
+      "sending": "Sending...",
+      "remembered": "Remembered your password?",
+      "signin": "Sign in"
+    },
+    "ResetPassword": {
+      "successTitle": "Password reset!",
+      "successDescription": "Your password has been reset successfully. You can now sign in with your new password.",
+      "backToLogin": "Sign in",
+      "invalidLinkTitle": "Invalid link",
+      "invalidLinkDescription": "This reset link is invalid or has expired. Please request a new link.",
+      "requestNewLink": "Request a new link",
+      "title": "New password",
+      "description": "Choose a new secure password for your account.",
+      "newPasswordLabel": "New password",
+      "newPasswordRequired": "Password is required",
+      "newPasswordMinLength": "Password must be at least 6 characters",
+      "confirmPasswordLabel": "Confirm password",
+      "confirmPasswordRequired": "Confirmation is required",
+      "confirmPasswordMismatch": "Passwords do not match",
+      "submit": "Reset password",
+      "submitting": "Resetting...",
+      "remembered": "Remembered your password?",
+      "signin": "Sign in",
+      "missingToken": "Missing or invalid token",
+      "missingTokenShort": "Missing token"
+    },
+    "Register": {
+      "title_default": "Create an account",
+      "title_employee": "Create a candidate account",
+      "title_pro": "Create a professional account",
+      "description_default": "Choose your profile type.",
+      "description_method": "Choose your sign-up method.",
+      "employeeCardTitle": "I'm looking for work",
+      "employeeCardSubtitle": "Create a candidate profile",
+      "proCardTitle": "I'm a business",
+      "proCardSubtitle": "Create a recruiter profile",
+      "googleRegister": "Create an account with Google",
+      "emailRegister": "Create an account with an email address",
+      "changeRole": "← Change profile type",
+      "alreadyHaveAccount": "Already have an account?",
+      "login": "Sign in",
+      "employee": {
+        "title": "Create an employee account",
+        "description": "Sign up as an employee.",
+        "firstNameLabel": "First name",
+        "lastNameLabel": "Last name",
+        "emailLabel": "Email",
+        "addressLabel": "Address",
+        "passwordLabel": "Password",
+        "passwordHint": "Password must contain: 8 characters, one uppercase, one number and one special character.",
+        "confirmPasswordLabel": "Confirm password",
+        "acceptTermsPrefix": "I accept the",
+        "terms": "terms of use",
+        "and": "and the",
+        "privacy": "privacy policy",
+        "submitting": "Signing up...",
+        "submit": "Sign up",
+        "alreadyHaveAccount": "Already have an account?",
+        "login": "Sign in",
+        "errors": {
+          "passwordMismatch": "Passwords do not match",
+          "acceptTerms": "You must accept the terms of use",
+          "generic": "An error occurred during sign up"
+        }
+      },
+      "pro": {
+        "title": "Create a professional account",
+        "description": "Fill in your company information.",
+        "companyNameLabel": "Company name",
+        "companyNamePlaceholder": "My company",
+        "departmentLabel": "Department / Team",
+        "departmentPlaceholder": "Human Resources",
+        "contactPersonLabel": "Contact person",
+        "contactPersonPlaceholder": "Jean Dupont",
+        "emailLabel": "Email",
+        "emailPlaceholder": "contact@company.com",
+        "phoneLabel": "Phone",
+        "phonePlaceholder": "01XXXXXXXX",
+        "addressLabel": "Address",
+        "addressPlaceholder": "123 rue de la République",
+        "cityLabel": "City",
+        "cityPlaceholder": "City",
+        "postcodeLabel": "Postcode",
+        "postcodePlaceholder": "Postcode",
+        "websiteLabel": "Website",
+        "websitePlaceholder": "https://www.company.com",
+        "sectorLabel": "Sector",
+        "sectorPlaceholder": "Select your sector",
+        "otherSectorLabel": "Other sector",
+        "otherSectorPlaceholder": "Your sector",
+        "passwordLabel": "Password",
+        "passwordHint": "Password must contain: 8 characters, one uppercase, one number and one special character.",
+        "confirmPasswordLabel": "Confirm password",
+        "acceptTermsPrefix": "I accept the",
+        "terms": "terms of use",
+        "and": "and the",
+        "privacy": "professional privacy policy",
+        "submitting": "Signing up...",
+        "submit": "Create my pro account",
+        "alreadyHaveAccount": "Already have an account?",
+        "login": "Sign in",
+        "errors": {
+          "passwordMismatch": "Passwords do not match",
+          "acceptTerms": "You must accept the terms of use",
+          "generic": "An error occurred during sign up"
+        }
+      }
+    }
+  },
+  "CreateOffer": {
+    "title": "Post your job offer!",
+    "newToShakeTheMap": "New to ShakeTheMap?",
+    "octopusGivesYou": "The ShakeTheMap octopus gives you a tentacle-up: get 20 free credits to post your first job offers for free.",
+    "creditInfo": "10 credits = 1 online offer",
+    "createAd": "Create your ad in minutes. Receive applications directly in your inbox.",
+    "postAJobOffer": "Post a job offer",
+    "mapAlt": "Map of Paris"
+  },
+  "CreateOfferCompany": {
+    "title": "What is the name of your company?",
+    "companyNameLabel": "Company name",
+    "companyNamePlaceholder": "Enter your company name",
+    "siretLabel": "Company SIRET",
+    "siretPlaceholder": "Enter your company SIRET",
+    "legalText": "By creating your offer, you accept the <cgvLink>Terms and Conditions</cgvLink> and declare that you have read the <privacyLink>data protection policy</privacyLink> of the shakethemap.com site.",
+    "nextButton": "Next",
+    "mapAlt": "Map of Paris"
+  },
+  "CreateOfferJobDetails": {
+    "title": "What is the position to be filled?",
+    "titleLabel": "Enter the desired position*",
+    "titlePlaceholder": "Salesperson, Baker, Accountant",
+    "addressLabel": "Position address*",
+    "addressPlaceholder": "Enter the exact work location address",
+    "workScheduleLabel": "Work schedule*",
+    "workSchedules": {
+      "fullTime": "Full-time",
+      "partTime": "Part-time"
+    },
+    "contractTypesLabel": "Type of contract*",
+    "contractTypes": {
+      "cdi": "Permanent contract",
+      "cdd": "Fixed-term contract",
+      "interim": "Temporary work",
+      "alternance": "Work-study",
+      "stage": "Internship",
+      "freelance": "Freelance",
+      "independent": "Independent",
+      "franchise": "Franchise",
+      "associe": "Associate",
+      "fonctionnaire": "Civil servant",
+      "stageLycee": "High school internship"
+    },
+    "remunerationLabel": "Remuneration",
+    "remunerationPeriod": "Monthly",
+    "salaryMinLabel": "Minimum",
+    "salaryMinPlaceholder": "0",
+    "salaryMaxLabel": "Maximum",
+    "salaryMaxPlaceholder": "0",
+    "nextButton": "Next",
+    "mapAlt": "Map of Paris"
+  },
+  "CreateOfferPersonal": {
+    "title": "Your personal information",
+    "description": "Please provide your personal information.",
+    "firstNameLabel": "First name*",
+    "firstNamePlaceholder": "John...",
+    "firstNameRequired": "First name is required",
+    "firstNameMinLength": "First name must be at least 2 characters",
+    "lastNameLabel": "Last name*",
+    "lastNamePlaceholder": "Doe...",
+    "lastNameRequired": "Last name is required",
+    "lastNameMinLength": "Last name must be at least 2 characters",
+    "emailLabel": "Email*",
+    "emailPlaceholder": "john.doe@email.com",
+    "emailRequired": "Email is required",
+    "emailInvalid": "Invalid email format",
+    "phoneLabel": "Phone number*",
+    "phonePlaceholder": "06XXXXXXXX",
+    "phoneRequired": "Phone number is required",
+    "phonePattern": "The number must be 10 digits",
+    "birthDateLabel": "Date of birth*",
+    "birthDateRequired": "Date of birth is required",
+    "passwordLabel": "Password*",
+    "passwordPlaceholder": "***************",
+    "passwordRequired": "Password is required",
+    "passwordMinLength": "Password must be at least 8 characters",
+    "passwordPattern": "Password must contain a lowercase letter, an uppercase letter, a number, and a special character",
+    "passwordHint": "Password must contain: 8 characters, one uppercase, one number and one special character.",
+    "confirmPasswordLabel": "Confirm password*",
+    "confirmPasswordPlaceholder": "***************",
+    "confirmPasswordRequired": "Password confirmation is required",
+    "passwordMismatch": "Passwords do not match",
+    "acceptTerms": "I accept the <termsLink>terms of use</termsLink> and the <privacyLink>privacy policy</privacyLink>.",
+    "acceptTermsRequired": "You must accept the terms of use",
+    "nextButton": "Next",
+    "submittingButton": "Saving...",
+    "alreadyHaveAccount": "Already have an account? <loginLink>Log in</loginLink>"
+  },
+  "CreateOfferPreview": {
+    "title": "Offer Preview",
+    "descriptionLabel": "Offer description*",
+    "descriptionPlaceholder": "Detailed job description...",
+    "publishButton": "Publish offer",
+    "summaryTitle": "Summary",
+    "summaryDescription": "Check your offer information",
+    "titleLabel": "Job Title",
+    "addressLabel": "Address",
+    "scheduleLabel": "Schedule",
+    "contractTypeLabel": "Contract Type",
+    "remunerationLabel": "Remuneration",
+    "salaryRange": "{min} to {max} € / month",
+    "notSpecified": "Not specified",
+    "footerText": "You can modify this information after publication"
+  },
+  "CreateOfferWriting": {
+    "title": "Write the offer",
+    "aiHelperTitle": "Need a little help writing your offer?",
+    "aiHelperDescription": "The content will be automatically generated using artificial intelligence. The generated content may not reflect the values and opinions of ShakeTheMap.",
+    "aiHelperButton": "Generate a job offer",
+    "separator": "or",
+    "manualTitle": "Have you already written your job offer?",
+    "manualButton": "Add my offer content",
+    "mapAlt": "Map of Paris"
+  }
+}

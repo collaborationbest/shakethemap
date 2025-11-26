@@ -1,0 +1,130 @@
+{
+  "ClientDashboard": {
+    "small_label": "client dashboard",
+    "greeting": "Hello {name}",
+    "subtitle": "Discover opportunities near you",
+    "placeholder_name": "[First Last]",
+    "search": {
+      "title": "My search",
+      "subtitle": "40 new opportunities near me!",
+      "view_offers": "View offers"
+    },
+    "applications": {
+      "title": "My applications",
+      "view_all": "view all",
+      "view_offer": "View offer",
+      "error_title": "Error",
+      "empty_title": "No applications",
+      "empty_desc": "You haven't applied to any offers yet"
+    },
+    "notifications": {
+      "title": "My notifications",
+      "view_all": "view all",
+      "error_title": "Error",
+      "empty_title": "No notifications",
+      "empty_desc": "You're all caught up!",
+      "read_message": "Read message",
+      "see_more": "See more"
+    },
+    "navigation": {
+      "title": "My access",
+      "profile": "My candidate profile",
+      "search_criteria": "My search criteria",
+      "messages": "My messages",
+      "settings": "My settings"
+    },
+    "profile_progress": {
+      "percent_label": "of your profile is completed!",
+      "description": "Having a complete profile helps you get more responses when contacting nearby companies.",
+      "view_checklist": "View my profile checklist",
+      "checklist_title": "Checklist to complete your profile",
+      "loading": "Loading...",
+      "complete_action": "Complete"
+    },
+    "profile": {
+      "title": "My profile",
+      "loading": "Loading...",
+      "placeholder_name": "User",
+      "default_title": "Candidate",
+      "view_public_profile": "View public profile",
+      "edit_profile": "Edit profile",
+      "credits": "Credits",
+      "role": "Role"
+    }
+  },
+  "RecruiterDashboard": {
+    "small_label": "recruiter dashboard",
+    "greeting": "Hello {name}",
+    "subtitle": "How are you feeling today?",
+    "placeholder_name": "[First Last]",
+    "search": {
+      "title": "My search",
+      "subtitle": "New candidates near me!",
+      "view_candidates": "View candidates"
+    },
+    "applications": {
+      "title": "My applications",
+      "view_all": "view all",
+      "view_offer": "View offer",
+      "error_title": "Error",
+      "empty_title": "No applications",
+      "empty_desc": "You haven't applied to any offers yet"
+    },
+    "messages": {
+      "title": "My messages",
+      "view_all": "view all",
+      "error_title": "Error",
+      "empty_title": "No new messages",
+      "loading": "Loading messages...",
+      "empty_desc": "You have no new messages",
+      "read_message": "Read message",
+      "see_more": "See more",
+      "no_message": "Pas de message"
+    },
+    "offers": {
+      "title": "My offers",
+      "create_offer": "Create offer",
+      "edit_offer": "Edit offer",
+      "no_offers": "No offers created yet",
+      "create_offer_description": "Create your first offer!",
+      "view_offer": "View offer",
+      "view_applications": "View applications",
+      "see_more": "See more",
+      "no_information": "No information"
+    },
+    "navigation": {
+      "title": "My access",
+      "profile": "My recruiter profile",
+      "messages": "My messages",
+      "offers": "My offers",
+      "settings": "My settings"
+    },
+    "profile_progress": {
+      "percent_label": "of your profile is completed!",
+      "description": "Having a complete profile helps you get more responses when contacting nearby companies.",
+      "view_checklist": "View my profile checklist",
+      "checklist_title": "Checklist to complete your profile",
+      "loading": "Loading...",
+      "complete_action": "Complete"
+    },
+    "credits": {
+      "title": "My credits",
+      "view_all": "Buy additional credits",
+      "error_title": "Error",
+      "empty_title": "10 credits",
+      "empty_desc": "You have",
+      "toast_title": "For now it's free!",
+      "toast_description": "Enjoy all the credits you want"
+    },
+    "profile": {
+      "title": "My profile",
+      "loading": "Loading...",
+      "placeholder_name": "User",
+      "default_title": "Candidate",
+      "view_profile": "View profile",
+      "edit_profile": "Edit profile",
+      "credits": "Credits",
+      "role": "Role"
+    }
+  }
+}

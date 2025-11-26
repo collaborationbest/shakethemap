@@ -1,0 +1,48 @@
+{
+  "completeProfileEmployee": {
+    "titleForm": "Complete your profile",
+    "descriptionForm": "Enter your job search preferences",
+    "submit": "Complete my profile",
+    "submitting": "Submitting...",
+    "errors": {
+      "select_sector": "Please select at least one sector",
+      "select_notification": "Please select at least one notification type",
+      "address_required": "Address is required",
+      "distance_required": "Distance is required",
+      "distance_min": "Minimum distance is 1 km",
+      "distance_max": "Maximum distance is 200 km",
+      "save_generic": "An error occurred while saving your profile.",
+      "not_authenticated": "You must be logged in to perform this action.",
+      "not_permitted": "You do not have the necessary permissions.",
+      "server_error": "Server error. Please try again later."
+    },
+    "sectors": {
+      "label": "Sectors",
+      "help": "Select all sectors that interest you",
+      "alimentation": "Food & catering",
+      "sante": "Health and personal care",
+      "mode": "Fashion, crafts and communication",
+      "metallurgie": "Metallurgy, mechanics and others",
+      "construction": "Construction and public works",
+      "maintenance": "Maintenance and green spaces",
+      "multimedia": "Multimedia, performing arts and activities"
+    },
+    "address": {
+      "label": "Address",
+      "placeholder": "123 rue de la République, 75001 Paris"
+    },
+    "distance": {
+      "label": "Search radius (km)",
+      "help": "Search radius around your address (1-200 km)",
+      "min": "1",
+      "max": "200"
+    },
+    "notifications": {
+      "label": "Notification types",
+      "help": "How would you like to receive job offer notifications?",
+      "email": "Email",
+      "sms": "SMS",
+      "whatsapp": "WhatsApp"
+    }
+  }
+}

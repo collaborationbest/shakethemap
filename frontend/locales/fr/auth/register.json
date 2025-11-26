@@ -1,0 +1,110 @@
+{
+  "register": {
+    "titleForm": "Créer un compte",
+    "descriptionForm": "Choisissez votre type de profil.",
+    "title_employee": "Créer un compte candidat",
+    "title_pro": "Créer un compte professionnel",
+    "description": "Choisissez votre type de profil.",
+    "description_method": "Choisissez votre méthode d'inscription.",
+    "employeeCardTitle": "Je cherche du travail",
+    "employeeCardSubtitle": "Créer un profil candidat",
+    "proCardTitle": "Je suis une entreprise",
+    "proCardSubtitle": "Créer un profil recruteur",
+    "googleRegister": "Créer un compte avec Google",
+    "emailRegister": "Créer un compte avec une adresse email",
+    "changeRole": "← Changer de type de profil",
+    "alreadyHaveAccount": "Vous avez déjà un compte ?",
+    "submit": "Connectez-vous",
+    "submitting": "Signing up...",
+    "employee": {
+      "titleForm": "Créer un compte candidat",
+      "descriptionForm": "Inscrivez-vous en tant que candidat.",
+      "firstName": {
+        "label": "Prénom",
+        "placeholder": "Jean"
+      },
+      "lastName": {
+        "label": "Nom",
+        "placeholder": "Dupont"
+      },
+      "email": {
+        "label": "Email",
+        "placeholder": "email@exemple.com"
+      },
+      "password": {
+        "label": "Mot de passe",
+        "placeholder": "***************"
+      },
+      "passwordHint": "Le mot de passe doit contenir : 8 caractères, une majuscule, un chiffre et un caractère spécial.",
+      "confirmPassword": {
+        "label": "Confirmation du mot de passe",
+        "placeholder": "***************"
+      },
+      "acceptTermsPrefix": "J'accepte les",
+      "terms": "conditions d'utilisation",
+      "and": "et la",
+      "privacy": "politique de confidentialité",
+      "submitting": "Inscription...",
+      "submit": "S'inscrire",
+      "alreadyHaveAccount": "Vous avez déjà un compte ?",
+      "login": "Connectez-vous",
+      "errors": {
+        "passwordMismatch": "Les mots de passe ne correspondent pas",
+        "acceptTerms": "Vous devez accepter les conditions d'utilisation",
+        "generic": "Une erreur est survenue pendant l'inscription"
+      }
+    },
+    "pro": {
+      "titleForm": "Créer un compte professionnel",
+      "descriptionForm": "Renseignez les informations de votre entreprise.",
+      "companyNameLabel": "Nom de l'entreprise",
+      "companyNamePlaceholder": "Mon entreprise",
+      "departmentLabel": "Département / Service",
+      "departmentPlaceholder": "Ressources humaines",
+      "contactPersonLabel": "Personne de contact",
+      "contactPersonPlaceholder": "Jean Dupont",
+      "emailLabel": "Email",
+      "emailPlaceholder": "contact@entreprise.com",
+      "phoneLabel": "Téléphone",
+      "phonePlaceholder": "01XXXXXXXX",
+      "addressLabel": "Adresse",
+      "addressPlaceholder": "123 rue de la République",
+      "cityLabel": "Ville",
+      "postcodeLabel": "Code postal",
+      "websiteLabel": "Site web",
+      "websitePlaceholder": "https://www.entreprise.com",
+      "sectorLabel": "Secteur d'activité",
+      "sectorPlaceholder": "Sélectionnez votre secteur",
+      "otherSectorLabel": "Précisez votre secteur",
+      "otherSectorPlaceholder": "Votre secteur d'activité",
+      "passwordLabel": "Mot de passe",
+      "passwordHint": "Le mot de passe doit contenir : 8 caractères, une majuscule, un chiffre et un caractère spécial.",
+      "confirmPasswordLabel": "Confirmation du mot de passe",
+      "acceptTermsPrefix": "J'accepte les",
+      "terms": "conditions d'utilisation",
+      "and": "et la",
+      "privacy": "politique de confidentialité professionnelles",
+      "submitting": "Inscription...",
+      "submit": "Créer mon compte pro",
+      "alreadyHaveAccount": "Vous avez déjà un compte ?",
+      "login": "Connectez-vous",
+      "errors": {
+        "passwordMismatch": "Les mots de passe ne correspondent pas",
+        "acceptTerms": "Vous devez accepter les conditions d'utilisation",
+        "generic": "Une erreur est survenue pendant l'inscription"
+      }
+    },
+    "choice": {
+      "titleForm": "Créer un compte",
+      "descriptionForm": "Choisissez votre type de profil.",
+      "employee": "Je cherche du travail",
+      "pro": "Je suis une entreprise",
+      "employeeCardTitle": "Je cherche du travail",
+      "employeeCardSubtitle": "Créer un profil candidat",
+      "proCardTitle": "Je suis une entreprise",
+      "proCardSubtitle": "Créer un profil recruteur",
+      "login": "Connectez-vous",
+      "alreadyHaveAccount": "Vous avez déjà un compte ?"
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "companyName": "Résidence Belle-Vie",
+  "companyRegistrationNumber": "B778201",
+  "companyWebsite": "https://www.belle-vie.lu",
+  "companyAddress": "6 Rue de l’Église, L-4730 Pétange",
+  "companyLogo": "https://www.belle-vie.lu/logo.png",
+
+  "contactRecruiterTitle": "Responsable RH",
+  "recruiterFirstName": "Nathalie",
+  "recruiterLastName": "Hostert",
+  "recruiterPhone": "+35226591234",
+
+  "title": "Aide-soignant en maison de repos",
+  "description": "Assistance aux résidents dans leurs activités quotidiennes. Poste en intérim avec horaires variables.",
+  "numberOfPositions": 4,
+
+  "experienceRequired": 1,
+  "missionStartType": "IMMEDIATE",
+  "missionStartDate": "2025-11-01",
+  "contractType": "INTERIM",
+  "parentalLeaveReplacement": false,
+  "workLocation": "6 Rue de l’Église, L-4730 Pétange",
+  "workTimeType": "FULL_TIME",
+  "hoursPerWeek": 40,
+  "remarks": "Travail en horaires décalés (matin, soir, week-end).",
+
+  "qualifications": "Formation aide-soignant ou équivalent",
+  "certifications": "Diplôme reconnu par le ministère de la Santé",
+  "training": "Formation gestes et postures",
+  "licenses": [],
+  "vehicleRequired": true,
+  "sectors": ["healthcare"],
+
+  "luxembourgishLevel": "A",
+  "germanLevel": "B",
+  "frenchLevel": "C",
+  "englishLevel": "A",
+  "otherLanguages": ""
+}

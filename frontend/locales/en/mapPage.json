@@ -1,0 +1,53 @@
+{
+  "MapPage": {
+    "loading": {
+      "map": "Loading map...",
+      "offers": "Loading offers..."
+    },
+    "location": {
+      "geolocation_not_supported": "Geolocation is not supported by your browser",
+      "generic_error": "Error getting your position",
+      "permission_denied": "Geolocation access denied",
+      "position_unavailable": "Position unavailable",
+      "timeout": "Request timed out"
+    },
+    "search_in_this_area": "Search in this area ({count})",
+    "LocationConfirmModal": {
+      "title": "Confirm new position",
+      "description": "Do you want to set this new position as your location?",
+      "cancel": "Cancel",
+      "confirm": "Confirm"
+    },
+    "MapControls": {
+      "placeholder_search": "Search...",
+      "center_title": "Center on my location",
+      "locate_title": "Locate my position"
+    },
+    "OffersList": {
+      "title": "Offers list",
+      "empty_title": "No offers visible in this area",
+      "empty_desc": "Move or zoom the map to see more offers",
+      "contract_default": "Contract",
+      "no_description": "No description available",
+      "view_offer": "View offer",
+      "offers_count": "{count, plural, one {# offer} other {# offers}}"
+    },
+    "OfferDetail": {
+      "title": "Offer details",
+      "published": "Published {date}",
+      "contract_default": "Contract",
+      "description_title": "Job description",
+      "no_description": "No description available",
+      "view_full_offer": "View full offer",
+      "qualifications": "Qualifications",
+      "certifications": "Certifications",
+      "remarks": "Remarks",
+      "experience_required": "Experience required",
+      "years": "years"
+    },
+    "InteractiveMap": {
+      "your_position": "Your position",
+      "hold_and_drag": "Hold and drag to move"
+    }
+  }
+}

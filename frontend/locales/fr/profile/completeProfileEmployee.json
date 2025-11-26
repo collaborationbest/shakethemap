@@ -1,0 +1,47 @@
+{
+  "completeProfileEmployee": {
+    "titleForm": "Complétez votre profil",
+    "descriptionForm": "Renseignez vos préférences de recherche d'emploi",
+    "submit": "Compléter mon profil",
+    "submitting": "Envoi en cours...",
+    "errors": {
+      "select_sector": "Veuillez sélectionner au moins un secteur d'activité",
+      "select_notification": "Veuillez sélectionner au moins un type de notification",
+      "address_required": "L'adresse est obligatoire",
+      "distance_required": "La distance est obligatoire",
+      "distance_min": "La distance minimum est 1 km",
+      "distance_max": "La distance maximum est 200 km",
+      "save_generic": "Une erreur est survenue lors de la sauvegarde de votre profil.",
+      "not_authenticated": "Vous devez être connecté pour effectuer cette action.",
+      "not_permitted": "Vous n'avez pas les permissions nécessaires.",
+      "server_error": "Erreur serveur. Veuillez réessayer dans quelques instants."
+    },
+    "sectors": {
+      "label": "Secteurs d'activité",
+      "help": "Sélectionnez tous les secteurs qui vous intéressent",
+      "alimentation": "Alimentation, restauration",
+      "sante": "Santé et soin à la personne",
+      "mode": "Mode, artisanat d'art et communication",
+      "metallurgie": "Métallurgie, mécanique et autres",
+      "construction": "Bâtiment et travaux publics",
+      "maintenance": "Entretien, maintenance et espaces verts",
+      "multimedia": "Multimédia, spectacle et activités"
+    },
+    "address": {
+      "label": "Adresse",
+      "placeholder": "123 rue de la République, 75000 Paris"
+    },
+    "distance": {
+      "label": "Rayon de recherche (km)",
+      "help": "Rayon de recherche autour de votre adresse (1-200 km)",
+      "min": "1",
+      "max": "200"
+    },
+    "notifications": {
+      "label": "Types de notifications",
+      "help": "Comment souhaitez-vous recevoir les notifications d'offres d'emploi ?",
+      "email": "Email",
+      "whatsapp": "WhatsApp"
+    }
+  }
+}

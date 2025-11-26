@@ -1,0 +1,75 @@
+{
+  "completeProfileEmployee2": {
+    "titleForm": "Complete your profile",
+    "descriptionForm": "Give us some information about yourself",
+    "step1": {
+      "title": "Complete your profile",
+      "description": "Give us some information about yourself"
+    },
+    "step2": {
+      "title": "Complete your profile",
+      "description": "Give us some information about yourself"
+    },
+    "step3": {
+      "title": "Complete your profile",
+      "description": "Give us some information about yourself"
+    },
+
+    "phone": {
+      "label": "Phone number",
+      "placeholder": "06 XX XX XX XX"
+    },
+    "birthDate": {
+      "label": "Birth date",
+      "placeholder": "06 XX XX XX XX"
+    },
+    "submit": "Submit",
+    "previous": "Previous",
+    "next": "Next",
+    "of": "of",
+    "step": "Step",
+    "yearsOfExperience": {
+      "label": "Your number of years of experience",
+      "placeholder": "Years of experience"
+    },
+    "diploma": {
+      "label": "Your diploma",
+      "placeholder": "Write here your diploma"
+    },
+    "skills": {
+      "label": "Your skills",
+      "placeholder": "List your skills"
+    },
+    "cv": {
+      "label": "CV",
+      "placeholder": "CV",
+      "help": "Accepted formats: PDF, Word (max 5MB)"
+    },
+    "cvUrl": {
+      "label": "CV"
+    },
+    "background": {
+      "label": "Your professional background",
+      "placeholder": "List your professional background"
+    },
+    "motivations": {
+      "label": "Your motivations",
+      "placeholder": "List your motivations"
+    },
+    "strengths": {
+      "label": "Your strengths",
+      "placeholder": "List your strengths"
+    },
+    "expectations": {
+      "label": "Your expectations",
+      "placeholder": "List your expectations"
+    },
+    "recap": {
+      "formComplete": "Recap",
+      "noData": "-",
+      "redirect": "Redirect",
+      "description": "Check your information before finalizing your profile",
+      "formCompleteDescription": "Check your information before finalizing your profile"
+    }
+  }
+}

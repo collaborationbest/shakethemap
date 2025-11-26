@@ -1,0 +1,75 @@
+{
+  "completeProfileEmployee2": {
+    "titleForm": "Completer votre profil",
+    "descriptionForm": "Renseignez vos préférences de recherche d'emploi",
+    "step1": {
+      "title": "Infos personnelles",
+      "description": "Renseignez vos préférences de recherche d'emploi"
+    },
+    "step2": {
+      "title": "Votre expérience",
+      "description": "Renseignez vos préférences de recherche d'emploi"
+    },
+    "step3": {
+      "title": "Votre parcours professionnel",
+      "description": "Renseignez votre parcours professionnel"
+    },
+
+    "phone": {
+      "label": "Numéro de téléphone",
+      "placeholder": "06 XX XX XX XX"
+    },
+    "birthDate": {
+      "label": "Date de naissance",
+      "placeholder": "06 XX XX XX XX"
+    },
+    "submit": "Valider",
+    "previous": "Précédent",
+    "next": "Suivant",
+    "of": "de",
+    "step": "Étape",
+    "yearsOfExperience": {
+      "label": "Votre nombre d'années d'expérience",
+      "placeholder": "Expérience"
+    },
+    "diploma": {
+      "label": "Votre diplôme",
+      "placeholder": "Renseignez votre diplôme"
+    },
+    "skills": {
+      "label": "Vos compétences",
+      "placeholder": "Listez vos compétences"
+    },
+    "cv": {
+      "label": "CV",
+      "placeholder": "CV",
+      "help": "Formats acceptés : PDF, Word (max 5MB)"
+    },
+    "cvUrl": {
+      "label": "CV"
+    },
+    "background": {
+      "label": "Votre parcours professionnel",
+      "placeholder": "Listez votre parcours professionnel"
+    },
+    "motivations": {
+      "label": "Vos motivations",
+      "placeholder": "Listez vos motivations"
+    },
+    "strengths": {
+      "label": "Vos forces",
+      "placeholder": "Listez vos forces"
+    },
+    "expectations": {
+      "label": "Vos attentes",
+      "placeholder": "Listez vos attentes"
+    },
+    "recap": {
+      "formComplete": "Récapitulatif",
+      "title": "Récapitulatif",
+      "noData": "-",
+      "description": "Vérifiez vos informations avant de finaliser votre profil",
+      "formCompleteDescription": "Vérifiez vos informations avant de finaliser votre profil"
+    }
+  }
+}

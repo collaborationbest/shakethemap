@@ -1,0 +1,16 @@
+version: '3.8'
+
+services:
+  backend:
+    image: guillaumeschaffer/shakethemap-backend:production
+    ports:
+      - "5000:5000"
+    environment:
+      ENV: ${ENV}
+      JWT_SECRET: ${JWT_SECRET}
+  frontend:
+    image: guillaumeschaffer/shakethemap-frontend:production
+    ports:
+      - "3000:3000"
+    environment:
+      ENV: ${ENV}

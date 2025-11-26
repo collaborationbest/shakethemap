@@ -1,0 +1,36 @@
+{
+  "mcpServers": {
+    "brevo_email_campaigns": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://mcp.brevo.com/v1/brevo_email_campaign_management/mcp/eyJhcGlfa2V5IjoieGtleXNpYi0xOGExY2I4M2ExZTZlZDg0MTIzN2VjNjUzNTk3NzNjYzlmY2FlNzY2OTc5YmQ5YjlhM2UzZGE0NjUzMzI0NDk2LTJhU1BHQWpuekc2bWJlMDMifQ=="
+      ]
+    },
+    "brevo_campaigns": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://mcp.brevo.com/v1/brevo_email_campaign_management/mcp/eyJhcGlfa2V5IjoieGtleXNpYi0xOGExY2I4M2ExZTZlZDg0MTIzN2VjNjUzNTk3NzNjYzlmY2FlNzY2OTc5YmQ5YjlhM2UzZGE0NjUzMzI0NDk2LTJhU1BHQWpuekc2bWJlMDMifQ=="
+      ]
+    },
+    "brevo_templates": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://mcp.brevo.com/v1/brevo_templates/mcp/eyJhcGlfa2V5IjoieGtleXNpYi0xOGExY2I4M2ExZTZlZDg0MTIzN2VjNjUzNTk3NzNjYzlmY2FlNzY2OTc5YmQ5YjlhM2UzZGE0NjUzMzI0NDk2LTJhU1BHQWpuekc2bWJlMDMifQ=="
+      ]
+    },
+    "brevo_analytics": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://mcp.brevo.com/v1/brevo_campaign_analytics/mcp/eyJhcGlfa2V5IjoieGtleXNpYi0xOGExY2I4M2ExZTZlZDg0MTIzN2VjNjUzNTk3NzNjYzlmY2FlNzY2OTc5YmQ5YjlhM2UzZGE0NjUzMzI0NDk2LTJhU1BHQWpuekc2bWJlMDMifQ=="
+      ]
+    }
+  }
+}

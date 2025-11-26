@@ -1,0 +1,16 @@
+{
+  "VerifyEmail": {
+    "missingToken": "Missing verification token",
+    "successMessage": "Your email has been successfully verified!",
+    "successTitle": "Success",
+    "successDescription": "Your email has been successfully verified",
+    "verificationErrorLog": "Error during verification:",
+    "errorMessage": "The verification link is invalid or has expired",
+    "errorTitle": "Error",
+    "errorDescription": "Could not verify your email",
+    "loadingTitle": "Verification in progress...",
+    "pageTitle": "Email verification",
+    "backToSettings": "Back to settings",
+    "retry": "Retry"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "DateOption": {
+    "dates": [
+      { "id": "today", "title": "Aujourd'hui" },
+      { "id": "week", "title": "Cette semaine" },
+      { "id": "month", "title": "Ce mois-ci" }
+    ]
+  }
+}

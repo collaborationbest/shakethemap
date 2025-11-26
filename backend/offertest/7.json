@@ -1,0 +1,39 @@
+{
+  "companyName": "Peinture Wagner S.à r.l.",
+  "companyRegistrationNumber": "B739221",
+  "companyWebsite": "https://www.peinture-wagner.lu",
+  "companyAddress": "18 Rue de la Gare, L-7535 Mersch",
+  "companyLogo": "https://www.peinture-wagner.lu/logo.png",
+
+  "contactRecruiterTitle": "Chef de chantier",
+  "recruiterFirstName": "Michel",
+  "recruiterLastName": "Reuter",
+  "recruiterPhone": "+35226991234",
+
+  "title": "Peintre en bâtiment",
+  "description": "Préparation des surfaces, application de peinture et finitions sur chantiers résidentiels et tertiaires.",
+  "numberOfPositions": 2,
+
+  "experienceRequired": 2,
+  "missionStartType": "IMMEDIATE",
+  "missionStartDate": "2025-10-30",
+  "contractType": "INTERIM",
+  "parentalLeaveReplacement": false,
+  "workLocation": "18 Rue de la Gare, L-7535 Mersch",
+  "workTimeType": "FULL_TIME",
+  "hoursPerWeek": 40,
+  "remarks": "Travail sur différents sites dans le centre du pays, véhicule de société fourni.",
+
+  "qualifications": "CAP Peintre ou expérience équivalente",
+  "certifications": "Formation sécurité chantier",
+  "training": "Formation interne sur les produits écologiques",
+  "licenses": ["AUTO"],
+  "vehicleRequired": true,
+  "sectors": ["construction"],
+
+  "luxembourgishLevel": "A",
+  "germanLevel": "B",
+  "frenchLevel": "B",
+  "englishLevel": "A",
+  "otherLanguages": ""
+}

@@ -1,0 +1,53 @@
+{
+  "MapPage": {
+    "loading": {
+      "map": "Chargement de la carte...",
+      "offers": "Chargement des offres..."
+    },
+    "location": {
+      "geolocation_not_supported": "La géolocalisation n'est pas supportée par votre navigateur",
+      "generic_error": "Erreur lors de l'obtention de votre position",
+      "permission_denied": "Accès à la géolocalisation refusé",
+      "position_unavailable": "Position non disponible",
+      "timeout": "Délai d'attente dépassé"
+    },
+    "search_in_this_area": "Rechercher dans cette zone ({count})",
+    "LocationConfirmModal": {
+      "title": "Confirmer la nouvelle position",
+      "description": "Voulez-vous définir cette nouvelle position comme votre localisation ?",
+      "cancel": "Annuler",
+      "confirm": "Confirmer"
+    },
+    "MapControls": {
+      "placeholder_search": "Rechercher...",
+      "center_title": "Recentrer sur ma position",
+      "locate_title": "Localiser ma position"
+    },
+    "OffersList": {
+      "title": "Liste des offres",
+      "empty_title": "Aucune offre visible dans cette zone",
+      "empty_desc": "Déplacez ou zoomez la carte pour voir plus d'offres",
+      "contract_default": "Contrat",
+      "no_description": "Pas de description disponible",
+      "view_offer": "Voir l'offre",
+      "offers_count": "{count, plural, one {# offre} other {# offres}}"
+    },
+    "OfferDetail": {
+      "title": "Détail de l'offre",
+      "published": "Publié {date}",
+      "contract_default": "Contrat",
+      "description_title": "Description du poste",
+      "no_description": "Pas de description disponible",
+      "view_full_offer": "Voir l'offre complète",
+      "qualifications": "Qualifications",
+      "certifications": "Certifications",
+      "remarks": "Remarques",
+      "experience_required": "Expérience requise",
+      "years": "ans"
+    },
+    "InteractiveMap": {
+      "your_position": "Votre position",
+      "hold_and_drag": "Maintenez et glissez pour déplacer"
+    }
+  }
+}

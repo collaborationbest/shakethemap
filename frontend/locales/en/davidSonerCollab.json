@@ -1,0 +1,19 @@
+{
+  "DavidSonerCollab": {
+    "title": "An Exclusive Surprise",
+    "description_1": "By joining the waiting list, you've just unlocked special access.",
+    "description_2_prefix": "We worked with",
+    "description_2_suffix": ", a local artist, to create an ultra-limited piece.",
+    "description_3": "A hint? It's wearable, it's showable, and it won't go unnoticed.",
+    "description_4": "But only the first subscribers will be in the know.",
+    "david_soner_name": "David Soner",
+    "email_placeholder": "Enter your email",
+    "button_loading": "Sending...",
+    "button_submit": "I want to know",
+    "success_title": "Thank you!",
+    "success_message_1": "You are now on the waiting list.",
+    "success_message_2": "Stay tuned, we'll write to you very soon with all the details.",
+    "button_back_home": "Back to home",
+    "error_generic": "An error occurred"
+  }
+}

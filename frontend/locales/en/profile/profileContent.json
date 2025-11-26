@@ -1,0 +1,108 @@
+{
+  "profileContent": {
+    "photoUpload": {
+      "errorTitle": "Error",
+      "errorInvalidType": "Only images are accepted",
+      "errorMaxSize": "Maximum size is 5 MB",
+      "changePhotoTitle": "Change photo"
+    },
+    "toast": {
+      "successTitle": "Success",
+      "successDescription": "Profile updated successfully",
+      "errorTitle": "Error",
+      "errorDescription": "Unable to update profile"
+    },
+    "navigation": {
+      "viewPublicProfile": "View public profile"
+    },
+    "profileHeader": {
+      "yearsOfExperience": "years of experience",
+      "addYearsOfExperience": "Add your years of experience",
+      "diplomaLabel": "Diploma:",
+      "addDiploma": "Add your diploma"
+    },
+    "modals": {
+      "editName": {
+        "title": "Edit name",
+        "description": "Edit your first name and last name",
+        "firstNameLabel": "First name",
+        "firstNamePlaceholder": "Your first name",
+        "lastNameLabel": "Last name",
+        "lastNamePlaceholder": "Your last name"
+      },
+      "editExperience": {
+        "titleEdit": "Edit experience",
+        "titleAdd": "Add experience",
+        "description": "Enter your years of experience",
+        "label": "Years of experience",
+        "placeholder": "Ex: 5"
+      },
+      "editDiploma": {
+        "titleEdit": "Edit diploma",
+        "titleAdd": "Add diploma",
+        "description": "Enter your diploma",
+        "label": "Diploma"
+      },
+      "editDescription": {
+        "title": "Edit description",
+        "description": "Describe yourself in a few lines",
+        "label": "Public description"
+      },
+      "editMotivations": {
+        "title": "Edit motivations",
+        "description": "What motivates you?",
+        "label": "Motivations"
+      },
+      "editStrengths": {
+        "title": "Edit strengths",
+        "description": "What are your strengths?",
+        "label": "Strengths"
+      },
+      "editBackground": {
+        "title": "Edit background",
+        "description": "Describe your professional background",
+        "label": "Professional background"
+      },
+      "editSkills": {
+        "title": "Edit skills",
+        "description": "List your skills",
+        "label": "Skills"
+      },
+      "editExpectations": {
+        "title": "Edit expectations",
+        "description": "What are your expectations?",
+        "label": "Expectations"
+      },
+      "fieldPlaceholder": "Enter {field}"
+    },
+    "sections": {
+      "description": {
+        "title": "Description",
+        "placeholder": "Add a description to introduce yourself to recruiters"
+      },
+      "motivations": {
+        "title": "Motivations",
+        "placeholder": "Share what motivates you in your search"
+      },
+      "strengths": {
+        "title": "Strengths",
+        "placeholder": "Highlight your main qualities and skills"
+      },
+      "background": {
+        "title": "Professional background",
+        "placeholder": "Describe your professional background"
+      },
+      "skills": {
+        "title": "Skills",
+        "placeholder": "List your main skills"
+      },
+      "expectations": {
+        "title": "Expectations",
+        "placeholder": "Describe your expectations for your next position"
+      }
+    },
+    "common": {
+      "modify": "Modify"
+    }
+  }
+}

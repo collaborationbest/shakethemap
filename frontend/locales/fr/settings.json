@@ -1,0 +1,12 @@
+{
+  "Settings": {
+    "title": "Mes paramètres",
+    "subtitle": "Gérez vos préférences et paramètres de compte",
+    "personal_info": "Mes informations personnelles",
+    "account_info": "Mon compte",
+    "privacy_policy": "Politique de confidentialité",
+    "terms_of_service": "CGU",
+    "logout": "Déconnexion",
+    "back": "Retour"
+  }
+}

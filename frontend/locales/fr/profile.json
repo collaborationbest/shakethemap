@@ -1,0 +1,32 @@
+{
+  "Profile": {
+    "loading": "Chargement...",
+    "error": "Erreur",
+    "unable_load_profile": "Impossible de charger vos informations de profil",
+    "success": "Succès",
+    "description_saved": "Description modifiée avec succès",
+    "photo_file_too_large": "Le fichier ne doit pas dépasser 5MB",
+    "photo_invalid_type": "Veuillez sélectionner un fichier image",
+    "photo_saved": "Photo de profil modifiée avec succès",
+    "photo_save_error": "Impossible de sauvegarder la photo",
+    "photo_preview_note": "Prévisualisez votre nouvelle photo avant de la sauvegarder",
+    "visible_by_recruiters": "Visible par les recruteurs",
+    "view_public_profile": "voir mon profil publique",
+    "modify_photo": "Modifier la photo de profil",
+    "modify_title_info": "Le titre est généré automatiquement selon vos postes recherchés. Modifiez vos informations dans 'Compléter le profil' pour le changer.",
+    "modify_title": "Modifier le titre",
+    "profile_title_heading": "Titre de votre profil",
+    "no_title_defined": "Aucun titre défini",
+    "public_description_heading": "Description publique",
+    "no_description_defined": "Aucune description définie",
+    "modify_description": "Modifier la description",
+    "edit_description_modal_title": "Modifier la description",
+    "edit_description_modal_description": "Personnalisez la description de votre profil",
+    "edit_description_field_label": "Description du profil",
+    "edit_description_placeholder": "Décrivez votre expérience, vos compétences et vos objectifs professionnels...",
+    "professional_information_heading": "Informations professionnelles",
+    "sections_heading": "Informations professionnelles",
+    "modify": "Modifier",
+    "not_provided": "Non renseigné"
+  }
+}

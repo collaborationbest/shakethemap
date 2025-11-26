@@ -1,0 +1,37 @@
+{
+  "OfferPage": {
+    "loading": "Loading the offer...",
+    "not_found_title": "Offer not found",
+    "not_found_desc": "This offer doesn't exist or is no longer available.",
+    "back": "Back",
+    "days_ago_one": "1 day ago",
+    "days_ago_many": "{count} days ago",
+    "salary_negotiable": "Salary to be negotiated",
+    "address_not_specified": "Address not specified",
+    "description_title": "Job description",
+    "salary_label": "Salary:",
+    "location_label": "Location:",
+    "start_date_label": "Start date:",
+    "published_label": "Published on {date}",
+    "apply": "Apply",
+    "company_info_title": "Company information",
+    "company_description_not_available": "Company description not available.",
+    "view_on_map": "View on the map",
+    "see_on_map": "See on map",
+    "application": {
+      "title": "Apply to this offer",
+      "at": "at",
+      "your_profile": "Your profile",
+      "employee_badge": "Candidate",
+      "profile_not_found": "Candidate profile not found. Please complete your profile first.",
+      "submit_error": "Error sending your application. Please try again.",
+      "profile_load_error": "Unable to load your profile. Please try again.",
+      "custom_message_label": "Personalized message (optional)",
+      "custom_message_placeholder": "Add a personalized message to introduce yourself or explain your motivation...",
+      "characters": "characters",
+      "cancel": "Cancel",
+      "sending": "Sending...",
+      "submit": "Send my application"
+    }
+  }
+}

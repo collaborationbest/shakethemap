@@ -1,0 +1,59 @@
+{
+  "PersonalInfo": {
+    "title": "Personal information",
+    "subtitle": "Manage your profile details",
+    "first_name": "First name",
+    "last_name": "Last name",
+    "birth_date": "Birth date",
+    "phone": "Phone",
+    "address": "Residential address",
+    "address_placeholder": "Start typing your address...",
+    "loading": "Loading...",
+    "save_in_progress": "Saving...",
+    "save_button": "Update information",
+    "delete_account": "Delete account",
+    "error_title": "Error",
+    "error_loading": "Unable to load your information",
+    "error_update": "Unable to update your information",
+    "success_update": "Your information has been updated",
+    "required_fields_message": "Please fill the required fields (first name, last name)",
+    "password": "Password",
+    "password_placeholder": "*********",
+    "change_password": "Change password",
+    "confirm_password": "Confirm password",
+    "confirm_password_placeholder": "*********",
+    "email": "Email",
+    "email_change_coming_soon": "Coming soon",
+    "current_password": "Current password",
+    "new_password": "New password",
+    "cancel": "Cancel",
+    "company_info": "Company information",
+    "company_info_subtitle": "Manage your company details",
+    "fill_current_password": "Please fill the current password",
+    "password_too_short": "The password must be at least 8 characters long",
+    "fill_new_password": "Please fill the new password",
+    "fill_confirm_password": "Please fill the confirm password",
+    "password_mismatch": "The password and confirm password do not match",
+    "success_password_update_title": "Password updated",
+    "success_password_update_description": "Your password has been updated successfully",
+    "error_update_password_title": "Error updating password",
+    "error_update_password_description": "Unable to update your password",
+    "update_email": "Update email",
+    "delete_account_confirm_title": "Delete account",
+    "delete_account_confirm_description": "Are you sure you want to delete your account? This action cannot be undone.",
+    "toast": {
+      "email_change": {
+        "title": "Success",
+        "description": "Check your email to verify the email change"
+      },
+      "success": {
+        "title": "Success",
+        "description": "Your information has been updated"
+      },
+      "error": {
+        "title": "Error",
+        "description": "Unable to update your information"
+      }
+    }
+  }
+}

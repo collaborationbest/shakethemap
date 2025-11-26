@@ -1,0 +1,39 @@
+{
+  "companyName": "LuxPack Industries",
+  "companyRegistrationNumber": "B956332",
+  "companyWebsite": "https://www.luxpack.lu",
+  "companyAddress": "Zone Industrielle Rolach, L-5280 Sandweiler",
+  "companyLogo": "https://www.luxpack.lu/logo.png",
+
+  "contactRecruiterTitle": "Responsable d’équipe",
+  "recruiterFirstName": "Julie",
+  "recruiterLastName": "Meyer",
+  "recruiterPhone": "+35227895423",
+
+  "title": "Opérateur de production",
+  "description": "Supervision de lignes d’emballage et de conditionnement. Contrôle qualité et respect des normes de sécurité.",
+  "numberOfPositions": 4,
+
+  "experienceRequired": 1,
+  "missionStartType": "IMMEDIATE",
+  "missionStartDate": "2025-10-29",
+  "contractType": "INTERIM",
+  "parentalLeaveReplacement": false,
+  "workLocation": "Zone Industrielle Rolach, L-5280 Sandweiler",
+  "workTimeType": "FULL_TIME",
+  "hoursPerWeek": 40,
+  "remarks": "Travail posté (3x8), primes de nuit incluses.",
+
+  "qualifications": "Aucune formation requise",
+  "certifications": "Formation hygiène HACCP souhaitée",
+  "training": "Formation sécurité obligatoire dès l’embauche",
+  "licenses": [],
+  "vehicleRequired": true,
+  "sectors": ["food"],
+
+  "luxembourgishLevel": "A",
+  "germanLevel": "A",
+  "frenchLevel": "B",
+  "englishLevel": "A",
+  "otherLanguages": ""
+}

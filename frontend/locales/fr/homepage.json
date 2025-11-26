@@ -1,0 +1,379 @@
+{
+  "Homepage": {
+    "CandidateLeftSection": {
+      "title": "Je suis un candidat",
+      "description": "Découvrez les offres près de chez vous et postulez facilement",
+      "feature-geolocated": "Offres géolocalisées : Jobs proches de vous, en temps réel",
+      "feature-chat": "Chat instantané avec les recruteurs",
+      "feature-ai": "Assistant IA pour compléter votre profil",
+      "feature-alerts": "Alertes personnalisées : Recevez uniquement les offres qui vous correspondent",
+      "feature-essential-jobs": "Métiers essentiels mis en avant : HORECA, artisanat, services clés",
+      "cta-mobile": "Voir les offres",
+      "cta-desktop": "Voir les offres autour de chez moi",
+      "cta-candidate": "Voir les offres"
+    },
+    "RecruiterRightSection": {
+      "title": "Je suis un recruteur",
+      "description": "Trouvez vos talents rapidement",
+      "feature-post": "Publiez votre première annonce en 5 minutes",
+      "feature-direct": "Échangez en direct avec les candidats disponibles proches de vous",
+      "feature-ai-offer": "Assistant IA pour rédiger vos offres de façon attractive et efficace",
+      "feature-filter": "Filtrage rapide par métier, expérience, disponibilité",
+      "feature-credits": "5 premières offres gratuites puis un système de crédit transparent",
+      "cta-mobile": "Voir candidats",
+      "cta-desktop": "Découvrir les candidats à proximité"
+    },
+    "MainHero": {
+      "title": "Votre prochain job ou votre futur talent est à un clic !",
+      "subtitle": "Inscription rapide, sans tracas. Commencez en quelques clics !",
+      "button-candidate": "Candidat : je recherche un job",
+      "button-recruiter": "Recruteur : publier ma première offre",
+      "image-alt": "Personne souriante"
+    },
+    "HeroSectionCandidate": {
+      "title-main": "Décroche un job à côté de chez toi",
+      "title-extra": "près de chez vous ou sur votre trajet",
+      "description": "Parcours la map, trouve un job, rempli ton profil en 2 minutes, discute directement !",
+      "input-placeholder": "Entrez votre e-mail",
+      "button-find-job": "Trouvez un travail",
+      "button-loading": "En cours...",
+      "success-message": "✓ Merci ! Tu seras averti lors de la sortie de l'application.",
+      "waiting-list-text": "rejoins la waiting list, tu seras averti lors de la sortie de l'application",
+      "error-generic": "Une erreur est survenue. Veuillez réessayer.",
+      "error-add-waiting-list": "Erreur lors de l'ajout à la waiting list"
+    },
+    "HeroSectionPro": {
+      "title-main": "Poste ton offre, c'est gratuit !",
+      "description": "Rempli le formulaire, regarde la map et discute avec les candidats autour de toi",
+      "input-placeholder": "Entre ton email",
+      "button-loading": "En cours...",
+      "success-message": "✓ Merci ! Tu seras averti lors de la sortie de l'application.",
+      "waiting-list-text": "Rejoins la waiting list, tu seras averti lors de la sortie de l'application",
+      "error-generic": "Une erreur est survenue. Veuillez réessayer.",
+      "error-add-waiting-list": "Erreur lors de l'ajout à la waiting list"
+    },
+    "MapSectionCandidate": {
+      "title-mobile": "Trouve un job à proximité !",
+      "title-desktop": "Navigue à travers la carte interactive de l’emploi",
+      "button-text": "Voir les offres",
+      "button-map": "Voir la map",
+      "image-alt": "Carte interactive des offres d'emploi pour les candidats",
+      "description-mobile": "Accède rapidement aux offres d'emploi disponibles au Luxembourg avec notre carte interactive.",
+      "description-desktop": "Accède rapidement aux offres d'emploi disponibles au Luxembourg avec notre carte interactive. Voir les opportunités près de chez vous dans divers secteurs: restauration, hôtellerie, santé, soins personnels et plus encore. En cliquant sur la carte, découvre les offres qui correspondent à ton profil et postule directement aux entreprises locales qui recrutent."
+    },
+    "SectorsSection": {
+      "title-mobile": "Trouve un job dans ton secteur",
+      "title-desktop": "Trouve un job dans ton secteur au Luxembourg et la grande région",
+      "subtitle-mobile": "Accède rapidement aux offres d'emploi disponibles au Luxembourg avec notre carte interactive.",
+      "subtitle-desktop": "Accède rapidement aux offres d'emploi disponibles au Luxembourg avec notre carte interactive. Voir les opportunités près de chez vous dans divers secteurs: restauration, hôtellerie, santé, soins personnels et plus encore. En cliquant sur la carte, découvre les offres qui correspondent à ton profil et postule directement aux entreprises locales qui recrutent.",
+      "see-offers": "Voir les offres",
+      "cta-mobile": "Obtenir un job",
+      "mobile-more": "Et + encore à découvrir",
+      "sectors": [
+        {
+          "id": 1,
+          "title": "Restauration, hôtellerie et soins"
+        },
+        {
+          "id": 2,
+          "title": "Santé et soins personnels"
+        },
+        {
+          "id": 3,
+          "title": "Mode, artisanat et communication"
+        },
+        {
+          "id": 4,
+          "title": "Métallurgie, mécanique et automobile"
+        },
+        {
+          "id": 5,
+          "title": "Multimédia, divertissement et divers"
+        },
+        {
+          "id": 6,
+          "title": "Construction et travaux publics"
+        },
+        {
+          "id": 7,
+          "title": "Maintenance, entretien et espaces verts"
+        }
+      ],
+      "sectors_full": [
+        { "id": 1, "title": "Alimentation, restauration et hôtellerie" },
+        { "id": 2, "title": "Santé et soins à la personne" },
+        { "id": 3, "title": "Informatique" },
+        { "id": 4, "title": "Juridique et audit" },
+        { "id": 5, "title": "Mode, artisanat d’art et communication" },
+        { "id": 6, "title": "Bâtiment et travaux publics" },
+        { "id": 7, "title": "Métallurgie, mécanique et automobile" },
+        { "id": 8, "title": "Multimédia, spectacle et activités diverses" },
+        { "id": 9, "title": "Services financiers" },
+        { "id": 10, "title": "Entretien, maintenance et espaces verts" }
+      ]
+    },
+    "OfferSection": {
+      "title-small": "Crée ton offre d'emploi",
+      "title-large": "Crée ton offre d'emploi en quelques clics",
+      "desc-small": "Publie rapidement tes offres d'emploi au Luxembourg avec notre générateur AI assisté.",
+      "desc-large": "Publie rapidement tes offres d'emploi au Luxembourg avec notre générateur AI assisté. En quelques clics tu peux écrire une offre claire et professionnelle adaptée à ton secteur (boulangerie, restauration, retail, artisanat…). Ton offre apparaît immédiatement sur la carte interactive pour attirer les candidats près de chez toi et booster ta visibilité locale.",
+      "button-create": "Crée mon offre",
+      "img-alt-1": "Interface de création d'offre 1",
+      "img-alt-2": "Interface de création d'offre 2",
+      "img-alt-3": "Interface de création d'offre 3"
+    },
+    "ChatProSection": {
+      "title-small": "Discute en temps réel avec tes candidats",
+      "title-large": "Discute en temps réel avec tes candidats en utilisant la messagerie instantanée",
+      "desc-small": "Simplifie ta recrutement avec notre système de messagerie intégré.",
+      "desc-large": "Simplifie ta recrutement avec notre système de messagerie intégré. Discute en temps réel avec les candidats au Luxembourg, réponds à leurs questions en temps réel et suis chaque candidature depuis un seul endroit. Tu peux filtrer les offres, ouvrir des conversations ciblées et archiver celles qui ne sont plus un priorité. Communication rapide et claire qui accélère le recrutement et te permet de vous connecter avec les profils appropriés.",
+      "img-alt-main": "Interface de chat professionnel",
+      "img-alt-2": "Interface de chat professionnel 2",
+      "img-alt-pers-2": "Candidat 2",
+      "img-alt-pers-3": "Candidat 3",
+      "button-create-account": "Crée mon compte"
+    },
+    "FindYourCandidateSection": {
+      "title-small": "Trouve des candidats près de chez toi",
+      "title-large": "Trouve des candidats près de chez toi",
+      "desc-small": "Avec ShakeTheMap, vois instantanément les candidats disponibles autour de ton entreprise.",
+      "desc-large": "Avec ShakeTheMap, vois instantanément les candidats disponibles autour de ton entreprise. Notre carte interactive te permet d'identifier les profils qualifiés à proximité, que ce soit des boulangers, des serveurs, des vendeurs ou d'autres métiers essentiels. Économise du temps dans le recrutement en contactant des candidats motivés qui sont géographiquement proches de tes locaux.",
+      "img-alt-map": "Carte des candidats disponibles",
+      "img-alt-pers-1": "Candidat 1",
+      "img-alt-pers-2": "Candidat 2",
+      "img-alt-pers-3": "Candidat 3",
+      "button-find-candidates": "Trouve des candidats"
+    },
+    "ChatSection": {
+      "title": "Discutez en temps réel avec les recruteurs",
+      "description-mobile": "Postulez en ligne et échangez directement avec les recruteurs grâce à notre messagerie instantanée.",
+      "description-desktop": "Postulez en ligne et échangez directement avec les recruteurs grâce à notre messagerie instantanée. En tant que candidat au Luxembourg, vous pouvez répondre aux offres, poser vos questions et organiser un entretien en seulement quelques messages. Notre système vous alerte dès qu'une nouvelle offre correspond à votre recherche afin que vous ne manquiez aucune opportunité d'emploi proche de chez vous.",
+      "button-signup": "S'inscrire",
+      "button-create-profile": "Créer mon profil candidat",
+      "image-alt": "Interface de chat avec les recruteurs",
+      "alert-1-alt": "Alerte chat 1",
+      "alert-2-alt": "Alerte chat 2"
+    },
+    "HowItWorksSection": {
+      "title": "Comment ça marche ?",
+      "description": "Postulez en ligne et échangez directement avec les recruteurs grâce à notre messagerie instantanée. En tant que candidat au Luxembourg, vous pouvez répondre aux offres, poser vos questions et organiser un entretien en seulement quelques messages.",
+      "items": [
+        {
+          "step": 1,
+          "title": "Repérez les opportunités",
+          "desc": "Consultez la carte interactive qui affiche en temps réel les offres d’emploi."
+        },
+        {
+          "step": 2,
+          "title": "Postulez en quelques clics",
+          "desc": "Postulez directement aux offres qui vous intéressent, sans CV ni démarches longues."
+        },
+        {
+          "step": 3,
+          "title": "Échangez via la messagerie instantanée",
+          "desc": "Discutez facilement avec les employeurs pour clarifier vos attentes et organiser un rendez-vous."
+        },
+        {
+          "step": 4,
+          "title": "Concluez rapidement",
+          "desc": "Validez votre engagement et commencez à travailler sans délais inutiles."
+        }
+      ],
+      "cta": "Créer mon profil candidat"
+    },
+    "HeroSectionPreLaunch": {
+      "badge": "Pré-lancement exclusif",
+      "title": "Trouve ton job, simplement. Là où tu es.",
+      "subtitle": "ShakeTheMap arrive bientôt ! Rejoins la communauté avant tout le monde et profite d'une surprise exclusive réservée aux premiers inscrits.",
+      "button": "Je m'inscris en avant-première",
+      "success_title": "Inscription réussie !",
+      "success_message": "Tu seras parmi les premiers informés du lancement.",
+      "countdown_prefix": "Lancement officiel dans :",
+      "countdown_days": "jours"
+    },
+    "PromoBlockDavidSoner": {
+      "title_prefix": "Une Surprise exclusive",
+      "title_link": "David Soner",
+      "title_suffix": "x ShakeTheMap",
+      "button": "Je découvre",
+      "pre_launch_title": "Un lancement qui a du style",
+      "pre_launch_description": "Pour marquer son pré-lancement, ShakeTheMap s'associe à David Soner, figure emblématique du street art, pour créer une édition visuelle unique. Les premiers inscrits auront accès à des surprises collector inspirées de son univers.",
+      "badge": "Collaboration spéciale",
+      "link_discover": "Découvrir l'univers de David Soner",
+      "card_subtitle": "Une collaboration unique pour un lancement inoubliable"
+    },
+    "SurprisesBlock": {
+      "title": "Des surprises pour les premiers inscrits",
+      "candidates_title": "Candidats",
+      "candidates_description": "Les premiers inscrits recevront une surprise exclusive imaginée par David Soner x ShakeTheMap.",
+      "candidates_hint": "Un indice ? Ça se porte, ça se montre... et ça ne passera pas inaperçu.",
+      "employers_title": "Employeurs",
+      "employers_description": "Le 1er et le 100e employeur inscrits gagneront une séance team building exclusive avec David Soner, pour vivre en équipe une immersion dans l'univers du street art.",
+      "for_you_badge": "C'est pour vous !",
+      "employers_winners": "1er & 100e inscrit"
+    },
+    "WhySubscribeNow": {
+      "title": "Pourquoi s'inscrire maintenant ?",
+      "reason_1": "Découvre ShakeTheMap en avant-première.",
+      "reason_2": "Reste informé du lancement officiel.",
+      "reason_3": "Profite d'une surprise exclusive David Soner x ShakeTheMap.",
+      "cta_text": "Inscris-toi maintenant !"
+    },
+    "SecondCTA": {
+      "title": "Rejoins la communauté",
+      "subtitle": "Choisis ton profil et rejoins l'aventure ShakeTheMap",
+      "button_candidate": "Je m'inscris comme candidat",
+      "button_employer": "Je m'inscris comme employeur",
+      "free_registration": "Inscription gratuite et sans engagement"
+    },
+    "SharedFaqSection": {
+      "title": "Questions fréquentes",
+      "faqs": {
+        "faq-1": {
+          "question": "ShakeTheMap est-il gratuit ?",
+          "answer": "Pour les candidats à la recherche d’un travail au Luxembourg ou en zone frontalière, l’utilisation est entièrement gratuite. Vous pouvez consulter les offres d’emploi au Luxembourg, discuter directement avec les employeurs et trouver un travail sans frais. Pour les employeurs, le dépôt d’offres (ex. agent de nettoyage Luxembourg, job électricien, job temps partiel Luxembourg) est proposé à un tarif accessible, adapté à la réalité du terrain. Aucun coût caché."
+        },
+        "faq-2": {
+          "question": "Dois-je créer un compte pour utiliser ShakeTheMap ?",
+          "answer": "Oui, la création d’un compte est nécessaire pour accéder à toutes les fonctionnalités : consulter les offres d’emploi au Luxembourg, postuler ou échanger via la messagerie instantanée. L’inscription est simple, rapide, et sans engagement."
+        },
+        "faq-3": {
+          "question": "Est-ce que je dois avoir un CV pour postuler ?",
+          "answer": "Non. ShakeTheMap privilégie le contact direct pour trouver un job rapidement. Pour postuler, il suffit d’avoir un profil complété sur la plateforme et d’envoyer un message via la messagerie intégrée."
+        },
+        "faq-4": {
+          "question": "Comment fonctionne l'intelligence artificielle sur ShakeTheMap ?",
+          "answer": "ShakeTheMap intègre un assistant intelligent qui vous aide à rédiger une offre ou un profil en quelques clics, que vous soyez employeur ou candidat. Cela permet de gagner du temps et d’augmenter les chances de contacts pertinents."
+        },
+        "faq-5": {
+          "question": "Quels types de contrats trouve-t-on sur ShakeTheMap ?",
+          "answer": "Tous les formats : temps plein, temps partiel, missions ponctuelles, remplacements ou emplois durables. L’offre s’adapte à votre disponibilité et à vos besoins."
+        },
+        "faq-6": {
+          "question": "Puis-je utiliser la plateforme si je suis frontalier ?",
+          "answer": "Oui. Que vous habitiez en France, en Belgique ou en Allemagne, vous pouvez chercher un job en zone frontalière et trouver des offres au Luxembourg grâce à la carte interactive."
+        },
+        "faq-7": {
+          "question": "Dans quels secteurs ShakeTheMap est-il actif ?",
+          "answer": "La plateforme cible les métiers de terrain et de proximité : restauration, commerce, artisanat, logistique, nettoyage, bâtiment, etc., et s’ouvre progressivement à d’autres secteurs."
+        },
+        "faq-8": {
+          "question": "Comment se fait la mise en relation ?",
+          "answer": "Chaque offre est cliquable : en un clic vous pouvez démarrer une discussion via la messagerie instantanée et échanger directement avec l’employeur."
+        },
+        "faq-9": {
+          "question": "Est-ce qu'il y a un engagement à l'inscription ?",
+          "answer": "Non. L’inscription est libre, sans abonnement ni engagement. Vous pouvez tester la plateforme à votre rythme."
+        },
+        "faq-10": {
+          "question": "Que faire si je rencontre un problème sur la plateforme ?",
+          "answer": "Un support est disponible depuis votre espace utilisateur : vous pouvez nous contacter pour toute question ou signalement."
+        },
+        "faq-11": {
+          "question": "Comment trouver un emploi près de chez moi avec ShakeTheMap ?",
+          "answer": "Activez la géolocalisation ou indiquez une zone de recherche : la carte affiche en temps réel les offres et vous pouvez filtrer puis postuler ou contacter l’employeur."
+        },
+        "faq-12": {
+          "question": "Est-ce que les entreprises répondent aux candidatures ?",
+          "answer": "Oui, les employeurs reçoivent les messages et peuvent répondre rapidement via la messagerie de ShakeTheMap."
+        }
+      }
+    },
+    "Footer": {
+      "logo-alt": "ShakeTheMap",
+      "description": "ShakeTheMap est une plateforme innovante qui connecte en temps réel les employeurs et les personnes en recherche d’emploi, principalement dans les secteurs de terrain. Grâce à une carte interactive, une messagerie instantanée intégrée et un assistant IA, elle facilite une mise en relation rapide et directe, sans démarches complexes, ni barrière à l’entrée. L’intelligence artificielle vous accompagne dès les premières étapes pour créer facilement une offre ou un profil pertinent.",
+      "contactTitle": "Contact",
+      "phone": "04 56 68 76 29",
+      "email": "contact@shakethemap.com",
+      "socialTitle": "Réseaux sociaux",
+      "socialPlaceholder": "À venir",
+      "candidateTitle": "Candidat",
+      "candidateDashboard": "Mon espace candidat",
+      "candidateMap": "Trouver un job à proximité",
+      "recruiterTitle": "Recruteur",
+      "recruiterEmployerSpace": "Espace entreprise",
+      "recruiterCreateOffer": "Déposer une offre",
+      "legal_notice": "Mentions légales",
+      "contact": "Contact",
+      "social_networks": "Réseaux sociaux",
+      "prelaunch_rules": "Règlement de Pré-lancement",
+      "copyright": "Tous droits réservés"
+    },
+    "RecruiterLanding": {
+      "Hero": {
+        "title": "Trouvez votre prochain talent luxembourgeois en 5 minutes",
+        "description": "Trouvez des candidats luxembourgeois, qualifiés et disponibles. Sans abonnement, sans complications.",
+        "cta": "Publier mon offre gratuitement",
+        "credits": "50 € de crédits offerts • Aucune carte bancaire requise"
+      },
+      "Steps": {
+        "title": "En 3 étapes, c'est fait !",
+        "description": "Recrutez au Luxembourg en toute simplicité",
+        "items": [
+          { "title": "Décrivez votre besoin", "desc": "Titre du poste, missions, profil recherché. Notre assistant IA vous aide à rendre votre annonce attractive pour les candidats luxembourgeois." },
+          { "title": "Définissez vos critères", "desc": "Expérience souhaitée, compétences linguistiques, disponibilité. Nos filtres feront le reste." },
+          { "title": "Publiez et recevez des candidatures", "desc": "Votre offre est visible immédiatement par les professionnels disponibles près de votre entreprise au Grand-Duché et dans les régions frontalières." }
+        ],
+        "cta": "Je crée mon offre maintenant"
+      },
+      "Ai": {
+        "title": "Votre offre, optimisée par l’IA",
+        "subtitle": "Pas d’inspiration ? Laissez l’IA vous aider",
+        "benefit_title": "Rédigez des annonces qui attirent les talents luxembourgeois",
+        "benefit_desc": "Notre assistant IA transforme vos idées en offres claires et engageantes, adaptées au marché de l’emploi luxembourgeois.",
+        "example_title": "Exemple concret :",
+        "example_input": "Vous tapez : \"Cherche comptable trilingue pour fiduciaire à Luxembourg\"",
+        "example_output": "L’IA propose : Une annonce complète avec missions, compétences linguistiques requises et avantages du poste.",
+        "multilingual": "Multilingue : Publiez en français, luxembourgeois, allemand ou anglais selon votre cible.",
+        "before_label": "AVANT",
+        "after_label": "APRÈS : Améliorer avec l’IA",
+        "before_placeholder": "Je suis à la recherche d’un mécanicien pour mon garage…",
+        "after_missions_title": "Vos missions :",
+        "after_mission_1": "Diagnostiquer les pannes mécaniques et électroniques",
+        "after_mission_2": "Réaliser les réparations nécessaires sur tous types de véhicules",
+        "after_mission_3": "Effectuer les opérations de maintenance préventive et corrective",
+        "after_mission_4": "Assurer le contrôle qualité des interventions…",
+        "field_label": "Description du poste *",
+        "after_intro": "Nous recherchons un mécanicien automobile H/F qualifié pour rejoindre l’équipe de notre garage, reconnu pour son sérieux, son expertise et son ambiance conviviale.",
+        "cta": "Publier ma première offre"
+      },
+      "NearCandidate": {
+        "title": "Des candidats visibles près de chez vous au Luxembourg",
+        "bullet_1_title": "Profils luxembourgeois actifs et motivés",
+        "bullet_1_desc": "Les candidats sur ShakeTheMap cherchent activement une opportunité au Grand-Duché. Ils connaissent le marché local et sont prêts à démarrer.",
+        "bullet_2_title": "Visibilité immédiate dans tout le Luxembourg",
+        "bullet_2_desc": "Dès publication, votre offre est visible par les profils luxembourgeois et de la Grande Région qui correspondent à vos critères.",
+        "cta": "Créer mon compte entreprise",
+        "contact": "Contacter {name}",
+        "view_profile": "Voir le profil",
+        "cards": [
+          { "name": "Théo", "role": "Mécanicien au Luxembourg" },
+          { "name": "Caroline", "role": "Baby-Sitter au Luxembourg" },
+          { "name": "Julien", "role": "Boulanger au Luxembourg" }
+        ]
+      },
+      "Chat": {
+        "title": "Contact direct, recrutement rapide",
+        "subtitle": "Zéro friction entre vous et vos futurs talents",
+        "bullet_1_title": "Messagerie intégrée",
+        "bullet_1_desc": "Un profil vous intéresse ? Contactez-le directement depuis la plateforme. Parfait pour le marché luxembourgeois où la réactivité fait la différence.",
+        "bullet_2_title": "Échanges en temps réel",
+        "bullet_2_desc": "Questions sur les compétences linguistiques, disponibilités, promesse de travail : tout se passe au même endroit.",
+        "bullet_3_title": "Vous gardez le contrôle",
+        "bullet_3_desc": "Vous choisissez qui contacter, quand et comment. Votre recrutement au Luxembourg, vos règles.",
+        "cta": "Publier ma première offre"
+      },
+      "TryForFree": {
+        "title": "Testez gratuitement",
+        "subtitle": "Transparent et sans engagement",
+        "offer": "Offre de lancement : 50 € offerts",
+        "desc": "Testez la plateforme et ses résultats.",
+        "benefit_1": "✔ Publications illimitées au Luxembourg et Grande Région",
+        "benefit_2": "✔ Accès à tous les profils luxembourgeois géolocalisés",
+        "benefit_3": "✔ Messagerie avec les candidats",
+        "benefit_4": "✔ Assistant IA multilingue inclus",
+        "cta": "Publier ma première offre"
+      }
+    }
+  }
+}

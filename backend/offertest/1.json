@@ -1,0 +1,39 @@
+{
+  "companyName": "Constructions Schmit S.A.",
+  "companyRegistrationNumber": "B105432",
+  "companyWebsite": "https://www.constructions-schmit.lu",
+  "companyAddress": "20 Avenue Monterey Luxembourg Luxembourg L2163",
+  "companyLogo": "https://www.constructions-schmit.lu/logo.png",
+
+  "contactRecruiterTitle": "Chargé de recrutement",
+  "recruiterFirstName": "Patrick",
+  "recruiterLastName": "Meyer",
+  "recruiterPhone": "+35226785412",
+
+  "title": "Manœuvre en construction",
+  "description": "Nous recherchons plusieurs manœuvres pour des chantiers résidentiels et publics au Luxembourg. Début immédiat.",
+  "numberOfPositions": 4,
+
+  "experienceRequired": 1,
+  "missionStartType": "IMMEDIATE",
+  "missionStartDate": "2025-10-25",
+  "contractType": "INTERIM",
+  "parentalLeaveReplacement": false,
+  "workLocation": "20 Avenue Monterey Luxembourg Luxembourg L2163",
+  "workTimeType": "FULL_TIME",
+  "hoursPerWeek": 40,
+  "remarks": "Déplacements sur plusieurs chantiers possibles",
+
+  "qualifications": "Aucune formation spécifique requise",
+  "certifications": "Formation sécurité chantier (atout)",
+  "training": "Formation interne sur la sécurité",
+  "licenses": ["AUTO"],
+  "vehicleRequired": true,
+  "sectors": ["construction"],
+
+  "luxembourgishLevel": "A",
+  "germanLevel": "A",
+  "frenchLevel": "B",
+  "englishLevel": "NA",
+  "otherLanguages": ""
+}

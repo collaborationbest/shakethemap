@@ -1,0 +1,39 @@
+{
+  "companyName": "Bâtiments Muller S.A.",
+  "companyRegistrationNumber": "B667432",
+  "companyWebsite": "https://www.batimentsmuller.lu",
+  "companyAddress": "3 Rue de Neudorf, L-2222 Luxembourg",
+  "companyLogo": "https://www.batimentsmuller.lu/logo.png",
+
+  "contactRecruiterTitle": "Chef de chantier",
+  "recruiterFirstName": "Paul",
+  "recruiterLastName": "Goergen",
+  "recruiterPhone": "+35224893210",
+
+  "title": "Aide-maçon",
+  "description": "Préparation des matériaux, soutien à la pose de murs, nettoyage et rangement du chantier.",
+  "numberOfPositions": 4,
+
+  "experienceRequired": 0,
+  "missionStartType": "IMMEDIATE",
+  "missionStartDate": "2025-10-30",
+  "contractType": "INTERIM",
+  "parentalLeaveReplacement": false,
+  "workLocation": "3 Rue de Neudorf, L-2222 Luxembourg",
+  "workTimeType": "FULL_TIME",
+  "hoursPerWeek": 40,
+  "remarks": "Poste en extérieur, mission renouvelable.",
+
+  "qualifications": "Aucune formation requise",
+  "certifications": "Formation sécurité chantier (souhaitée)",
+  "training": "Formation pratique sur site",
+  "licenses": ["AUTO"],
+  "vehicleRequired": true,
+  "sectors": ["construction"],
+
+  "luxembourgishLevel": "A",
+  "germanLevel": "A",
+  "frenchLevel": "B",
+  "englishLevel": "NA",
+  "otherLanguages": ""
+}

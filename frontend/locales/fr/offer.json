@@ -1,0 +1,37 @@
+{
+  "OfferPage": {
+    "loading": "Chargement de l'offre...",
+    "not_found_title": "Offre non trouvée",
+    "not_found_desc": "Cette offre n'existe pas ou n'est plus disponible.",
+    "back": "Retour",
+    "days_ago_one": "il y a 1 jour",
+    "days_ago_many": "il y a {count} jours",
+    "salary_negotiable": "Salaire à négocier",
+    "address_not_specified": "Adresse non spécifiée",
+    "description_title": "Description du poste",
+    "salary_label": "Salaire:",
+    "location_label": "Localisation:",
+    "start_date_label": "Date de début:",
+    "published_label": "Publié le {date}",
+    "apply": "Postuler",
+    "company_info_title": "Informations entreprise",
+    "company_description_not_available": "Description de l'entreprise non disponible.",
+    "view_on_map": "Voir sur la carte",
+    "see_on_map": "Voir sur la carte",
+    "application": {
+      "title": "Postuler à cette offre",
+      "at": "chez",
+      "your_profile": "Votre profil",
+      "employee_badge": "Candidat",
+      "profile_not_found": "Profil candidat non trouvé. Veuillez compléter votre profil d'abord.",
+      "submit_error": "Erreur lors de l'envoi de votre candidature. Veuillez réessayer.",
+      "profile_load_error": "Impossible de charger votre profil. Veuillez réessayer.",
+      "custom_message_label": "Message personnalisé (optionnel)",
+      "custom_message_placeholder": "Ajoutez un message personnalisé pour vous présenter ou expliquer votre motivation...",
+      "characters": "caractères",
+      "cancel": "Annuler",
+      "sending": "Envoi...",
+      "submit": "Envoyer ma candidature"
+    }
+  }
+}

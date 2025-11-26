@@ -1,0 +1,39 @@
+{
+  "publicProfile": {
+    "loading": "Chargement du profil...",
+    "notFound": {
+      "title": "Profil non trouvé",
+      "description": "Le profil demandé n'existe pas ou n'est plus disponible."
+    },
+    "header": {
+      "yearsOfExperience": "ans d'expérience",
+      "diploma": "Diplôme",
+      "contactButton": "Contacter {name}"
+    },
+    "tabs": {
+      "description": "Description",
+      "experience": "Expérience",
+      "formation": "Formation"
+    },
+    "description": {
+      "title": "Description",
+      "motivations": "Mes motivations",
+      "strengths": "Mes points forts",
+      "expectations": "Mes attentes"
+    },
+    "experience": {
+      "title": "Expériences",
+      "professionalBackground": "Parcours professionnel",
+      "skills": "Compétences",
+      "noExperience": "Aucune expérience renseignée."
+    },
+    "formation": {
+      "title": "Formations",
+      "graduatedSince": "Diplômé depuis environ {years} ans",
+      "noFormation": "Aucune formation renseignée."
+    },
+    "common": {
+      "professional": "Professionnel"
+    }
+  }
+}

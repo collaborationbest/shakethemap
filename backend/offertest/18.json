@@ -1,0 +1,39 @@
+{
+  "companyName": "KitchenLux Catering",
+  "companyRegistrationNumber": "B612430",
+  "companyWebsite": "https://www.kitchenlux.lu",
+  "companyAddress": "10 Rue de Mühlenbach, L-2168 Luxembourg",
+  "companyLogo": "https://www.kitchenlux.lu/logo.png",
+
+  "contactRecruiterTitle": "Chef de cuisine",
+  "recruiterFirstName": "Joël",
+  "recruiterLastName": "Faber",
+  "recruiterPhone": "+35228764532",
+
+  "title": "Aide-cuisinier",
+  "description": "Préparation des plats, nettoyage du poste de travail et aide au service en restauration collective.",
+  "numberOfPositions": 3,
+
+  "experienceRequired": 0,
+  "missionStartType": "IMMEDIATE",
+  "missionStartDate": "2025-11-01",
+  "contractType": "INTERIM",
+  "parentalLeaveReplacement": false,
+  "workLocation": "10 Rue de Mühlenbach, L-2168 Luxembourg",
+  "workTimeType": "FULL_TIME",
+  "hoursPerWeek": 40,
+  "remarks": "Horaires continus, repas offerts sur place.",
+
+  "qualifications": "CAP Cuisine (souhaité)",
+  "certifications": "Formation hygiène HACCP",
+  "training": "Formation interne sécurité alimentaire",
+  "licenses": [],
+  "vehicleRequired": false,
+  "sectors": ["food"],
+
+  "luxembourgishLevel": "A",
+  "germanLevel": "A",
+  "frenchLevel": "C",
+  "englishLevel": "A",
+  "otherLanguages": ""
+}

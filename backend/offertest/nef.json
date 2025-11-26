@@ -1,0 +1,39 @@
+{
+  "companyName": "LuxTrans Delivery",
+  "companyRegistrationNumber": "B665489",
+  "companyWebsite": "https://www.luxtrans.lu",
+  "companyAddress": "4 Rue des Bruyères, L-1274 Howald",
+  "companyLogo": "https://www.luxtrans.lu/logo.png",
+
+  "contactRecruiterTitle": "Chef logistique",
+  "recruiterFirstName": "Karim",
+  "recruiterLastName": "Ammar",
+  "recruiterPhone": "+35226457812",
+
+  "title": "Chauffeur-livreur",
+  "description": "Livraison de colis et marchandises dans le sud du Luxembourg. Manutention légère et contact client.",
+  "numberOfPositions": 5,
+
+  "experienceRequired": 1,
+  "missionStartType": "IMMEDIATE",
+  "missionStartDate": "2025-10-31",
+  "contractType": "INTERIM",
+  "parentalLeaveReplacement": false,
+  "workLocation": "4 Rue des Bruyères, L-1274 Howald",
+  "workTimeType": "FULL_TIME",
+  "hoursPerWeek": 40,
+  "remarks": "Permis B requis, véhicule utilitaire fourni.",
+
+  "qualifications": "Aucune formation spécifique requise",
+  "certifications": "Permis B obligatoire",
+  "training": "Formation conduite sécurisée",
+  "licenses": ["AUTO"],
+  "vehicleRequired": false,
+  "sectors": ["maintenance"],
+
+  "luxembourgishLevel": "A",
+  "germanLevel": "A",
+  "frenchLevel": "C",
+  "englishLevel": "A",
+  "otherLanguages": ""
+}

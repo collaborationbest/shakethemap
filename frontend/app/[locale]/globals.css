@@ -1,0 +1,446 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --foreground-rgb: 0, 0, 0;
+  --background-start-rgb: 214, 219, 220;
+  --background-end-rgb: 255, 255, 255;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --foreground-rgb: 255, 255, 255;
+    --background-start-rgb: 0, 0, 0;
+    --background-end-rgb: 0, 0, 0;
+  }
+}
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 0 0% 3.9%;
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 3.9%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 3.9%;
+    --primary: 0 0% 9%;
+    --primary-foreground: 0 0% 98%;
+    --secondary: 0 0% 96.1%;
+    --secondary-foreground: 0 0% 9%;
+    --muted: 0 0% 96.1%;
+    --muted-foreground: 0 0% 45.1%;
+    --accent: 0 0% 96.1%;
+    --accent-foreground: 0 0% 9%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 0 0% 89.8%;
+    --input: 0 0% 89.8%;
+    --ring: 0 0% 3.9%;
+    --chart-1: 12 76% 61%;
+    --chart-2: 173 58% 39%;
+    --chart-3: 197 37% 24%;
+    --chart-4: 43 74% 66%;
+    --chart-5: 27 87% 67%;
+    --radius: 0.5rem;
+  }
+
+  .dark {
+    --background: 0 0% 3.9%;
+    --foreground: 0 0% 98%;
+    --card: 0 0% 3.9%;
+    --card-foreground: 0 0% 98%;
+    --popover: 0 0% 3.9%;
+    --popover-foreground: 0 0% 98%;
+    --primary: 0 0% 98%;
+    --primary-foreground: 0 0% 9%;
+    --secondary: 0 0% 14.9%;
+    --secondary-foreground: 0 0% 98%;
+    --muted: 0 0% 14.9%;
+    --muted-foreground: 0 0% 63.9%;
+    --accent: 0 0% 14.9%;
+    --accent-foreground: 0 0% 98%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 0 0% 14.9%;
+    --input: 0 0% 14.9%;
+    --ring: 0 0% 83.1%;
+    --chart-1: 220 70% 50%;
+    --chart-2: 160 60% 45%;
+    --chart-3: 30 80% 55%;
+    --chart-4: 280 65% 60%;
+    --chart-5: 340 75% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html,
+  body {
+    overscroll-behavior: none;
+    -webkit-overflow-scrolling: touch;
+  }
+}
+
+.changa-one {
+  font-family: "Changa One", cursive;
+}
+
+.modify-link {
+  color: #8e8e8e;
+  font-family: "Barlow", sans-serif;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 100%;
+  letter-spacing: 1%;
+  text-decoration: underline;
+  text-decoration-style: solid;
+  text-decoration-thickness: 10%;
+  text-underline-offset: 25%;
+  text-decoration-skip-ink: auto;
+}
+
+.see-more-link {
+  font-family: "Barlow", sans-serif;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 16px;
+  line-height: 100%;
+  letter-spacing: 1%;
+  text-decoration: underline;
+  text-decoration-style: solid;
+  text-decoration-thickness: 10%;
+  text-decoration-skip-ink: auto;
+}
+
+.basic-link {
+  font-family: "Barlow", sans-serif;
+  font-weight: 700;
+  font-style: bold;
+  font-size: 16px;
+  line-height: 100%;
+  letter-spacing: 1%;
+  text-decoration: underline;
+  text-decoration-style: solid;
+  text-decoration-thickness: 10%;
+  text-decoration-skip-ink: auto;
+}
+
+.title-profile {
+  font-family: "Changa One", cursive;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 32px;
+  line-height: 98%;
+  letter-spacing: 1%;
+}
+
+.bold-profile {
+  font-family: "Barlow", sans-serif;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 24px;
+  line-height: 100%;
+  letter-spacing: 1%;
+}
+
+.custom-bold-24 {
+  font-family: "Barlow", sans-serif;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 24px;
+  line-height: 100%;
+  letter-spacing: 1%;
+}
+
+.custom-bold-16 {
+  font-family: "Barlow", sans-serif;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 16px;
+  line-height: 100%;
+  letter-spacing: 1%;
+}
+
+.custom-regular-32 {
+  font-family: "Changa One", cursive;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 32px;
+  line-height: 98%;
+  letter-spacing: 1%;
+}
+
+.custom-medium-16 {
+  font-family: "Barlow", sans-serif;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 16px;
+  line-height: 100%;
+  letter-spacing: 1%;
+}
+
+.text-profile {
+  font-family: "Barlow", sans-serif;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 16px;
+  line-height: 100%;
+  letter-spacing: 1%;
+}
+
+/* Classes de typography globales */
+
+.titre {
+  font-family: "Changa One", cursive;
+  font-weight: 400;
+  font-size: 32px;
+  line-height: 98%;
+  letter-spacing: 1%;
+  color: #050e31;
+}
+
+@media (min-width: 640px) {
+  .titre {
+    font-size: 40px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .titre {
+    font-size: 56px;
+  }
+}
+
+.sous-titre {
+  font-family: "Changa One", cursive;
+  font-weight: 400;
+  font-size: 32px;
+  line-height: 98%;
+  letter-spacing: 1%;
+  color: #1a1a1a;
+}
+
+.sous-sous-titre {
+  font-family: "Barlow", sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 100%;
+  letter-spacing: 1%;
+  color: #1a1a1a;
+}
+
+@media (min-width: 640px) {
+  .sous-sous-titre {
+    font-size: 20px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .sous-sous-titre {
+    font-size: 24px;
+  }
+}
+
+.texte-normal {
+  font-family: "Barlow", sans-serif;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 130%;
+  letter-spacing: 0.5%;
+  color: #4a4a4a;
+}
+
+.texte-important {
+  font-family: "Barlow", sans-serif;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 120%;
+  letter-spacing: 1%;
+  color: #1a1a1a;
+}
+
+.petit-texte {
+  font-family: "Barlow", sans-serif;
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 120%;
+  letter-spacing: 0.5%;
+  color: #6a6a6a;
+}
+
+/* Couleurs pour les types de jobs */
+
+:root {
+  /* Job Type 1 - Alimentation/Restauration */
+  --job-food-primary: #fa3f42;
+  --job-food-secondary: #ffdadb;
+
+  /* Job Type 2 - Santé/Soins */
+  --job-healthcare-primary: #519ef6;
+  --job-healthcare-secondary: #e0efff;
+
+  /* Job Type 3 - Mode/Beauté */
+  --job-fashion-primary: #942761;
+  --job-fashion-secondary: #ffd5eb;
+
+  /* Job Type 4 - Bâtiment/Construction */
+  --job-mechanics-primary: #414141;
+  --job-mechanics-secondary: #c7c7c7;
+
+  /* Job Type 5 - Mécanique/Automobile */
+  --job-multimedia-primary: #ef773f;
+  --job-multimedia-secondary: #ffe9df;
+
+  /* Job Type 6 - Multimédia/Spectacle */
+  --job-construction-primary: #3136b4;
+  --job-construction-secondary: #c5c7ef;
+
+  /* Job Type 7 - Espaces verts/Nature */
+  --job-maintenance-primary: #279474;
+  --job-maintenance-secondary: #d1fbef;
+
+  /* Job Type 8 - Services financiers */
+  --job-financial-primary: #279474;
+  --job-financial-secondary: #d1fbef;
+
+  /* Job Type 9 - Juridique */
+  --job-legal-primary: #279474;
+  --job-legal-secondary: #d1fbef;
+
+  /* Job Type 10 - IT */
+  --job-it-primary: #279474;
+  --job-it-secondary: #d1fbef;
+
+  /* Background colors */
+  --bg-light-gray: #fafafa;
+
+  /* Message colors */
+  --message-own-bg: rgba(250, 250, 250, 1);
+  --message-other-bg: rgba(255, 244, 102, 1);
+}
+
+/* Classes utilitaires pour les couleurs de jobs */
+.job-food-bg {
+  background-color: var(--job-food-primary);
+}
+.job-food-bg-light {
+  background-color: var(--job-food-secondary);
+}
+.job-food-text {
+  color: var(--job-food-primary);
+}
+
+.job-2-bg {
+  background-color: var(--job-2-primary);
+}
+.job-2-bg-light {
+  background-color: var(--job-2-secondary);
+}
+.job-2-text {
+  color: var(--job-2-primary);
+}
+
+.job-3-bg {
+  background-color: var(--job-3-primary);
+}
+.job-3-bg-light {
+  background-color: var(--job-3-secondary);
+}
+.job-3-text {
+  color: var(--job-3-primary);
+}
+
+.job-4-bg {
+  background-color: var(--job-4-primary);
+}
+.job-4-bg-light {
+  background-color: var(--job-4-secondary);
+}
+.job-4-text {
+  color: var(--job-4-primary);
+}
+
+.job-5-bg {
+  background-color: var(--job-5-primary);
+}
+.job-5-bg-light {
+  background-color: var(--job-5-secondary);
+}
+.job-5-text {
+  color: var(--job-5-primary);
+}
+
+.job-6-bg {
+  background-color: var(--job-6-primary);
+}
+.job-6-bg-light {
+  background-color: var(--job-6-secondary);
+}
+.job-6-text {
+  color: var(--job-6-primary);
+}
+
+.job-7-bg {
+  background-color: var(--job-7-primary);
+}
+.job-7-bg-light {
+  background-color: var(--job-7-secondary);
+}
+.job-7-text {
+  color: var(--job-7-primary);
+}
+
+/* Classes utilitaires pour les messages */
+.message-own-bg {
+  background-color: var(--message-own-bg);
+}
+.message-other-bg {
+  background-color: var(--message-other-bg);
+}
+
+/* Effet flip 3D */
+.group:hover .group-hover\:rotate-y-180 {
+  transform: rotateY(180deg);
+}
+
+.title-section {
+  font-family: "Changa One", cursive;
+  font-weight: 400;
+  font-size: clamp(24px, 5vw, 64px);
+  line-height: 110%;
+  letter-spacing: 1%;
+  color: rgba(10, 2, 29, 1);
+
+  text-align: center;
+  max-width: 64rem; /* équivalent de lg:max-w-7xl */
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 0.5rem; /* équivalent px-2 */
+  padding-right: 0.5rem;
+}
+
+/* Breakpoints alignés sur Tailwind */
+@media (max-width: 1024px) {
+  .title-hero {
+    max-width: 32rem; /* md:max-w-lg */
+  }
+}
+@media (max-width: 768px) {
+  .title-hero {
+    max-width: 28rem; /* sm:max-w-md */
+  }
+}
+@media (max-width: 640px) {
+  .title-hero {
+    max-width: 20rem; /* max-w-xs */
+  }
+}
+
+/* Fix z-index for Select component in map filter higher than leaflet map */
+[data-radix-popper-content-wrapper] {
+  z-index: 99999 !important;
+}

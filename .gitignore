@@ -1,0 +1,7 @@
+.env
+mysql-data/
+mysql-staging-data/
+mail.txt
+mysql-data-staging/
+.claude/
+

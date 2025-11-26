@@ -1,0 +1,64 @@
+{
+  "chat": {
+    "list": {
+      "title": "Messages",
+      "empty": "No conversations"
+    },
+    "item": {
+      "user_placeholder": "User",
+      "no_message": "No message",
+      "closed": "Conversation closed"
+    },
+    "interface": {
+      "not_found_title": "Conversation not found",
+      "not_found_description": "This conversation does not exist or you do not have access.",
+      "input_placeholder": "Type your message..."
+    },
+    "empty_state": {
+      "title": "No conversations",
+      "description": "Discover new opportunities and start chatting with recruiters.",
+      "cta": "See offers"
+    },
+    "header": {
+      "user_placeholder": "Candidate",
+      "status": {
+        "waiting_for_approval": "Waiting for approval",
+        "open": "Active conversation",
+        "closed": "Conversation closed",
+        "unknown": "Unknown status"
+      },
+      "view_offer_title": "View job offer",
+      "view_offer_label": "View offer",
+      "view_profile_title": "View candidate profile",
+      "view_profile_label": "Profile"
+    },
+    "employee_waiting": {
+      "title": "Waiting for approval",
+      "description": "Your message has been sent and is awaiting recruiter approval. You will receive a notification once approved.",
+      "info_title": "Tip",
+      "info_text": "You can continue browsing other offers while waiting.",
+      "status_waiting": "Status: Waiting"
+    },
+    "pro_waiting": {
+      "title": "Conversation awaiting approval",
+      "description": "A candidate wants to contact you. You can approve this conversation to start chatting or archive it if not interested.",
+      "info_title": "Action required",
+      "info_text": "This conversation will remain pending until you make a decision.",
+      "approve": "Approve conversation",
+      "archive": "Archive",
+      "status_waiting": "Status: Awaiting your decision"
+    },
+    "empty_state_pro": {
+      "title": "No conversations",
+      "description": "Discover new opportunities and start chatting with candidates.",
+      "info_title": "Tip",
+      "info_text": "You will receive a notification as soon as a candidate is interested in your offer.",
+      "status_none": "Status: No conversations"
+    },
+    "messages": {
+      "loading": "Loading messages...",
+      "error": "Error",
+      "empty_subtitle": "Be the first to send a message!"
+    }
+  }
+}

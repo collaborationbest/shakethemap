@@ -1,0 +1,24 @@
+{
+  "header": {
+    "view-offers": "View offers",
+    "my-candidate-space": "My candidate space",
+    "view-candidates-nearby": "View candidates nearby",
+    "credits": "credits",
+    "home": "Home",
+    "about": "About",
+    "faq": "FAQ",
+    "enterprise": "Enterprise",
+    "dashboard": "Dashboard",
+    "my-offers": "My offers",
+    "my-credits": "My credits",
+    "my-criteria": "My criteria",
+    "my-messages": "My messages",
+    "my-settings": "My settings",
+    "my-candidate-profile": "My candidate profile",
+    "my-applications": "My applications",
+    "my-company-profile": "My company profile",
+    "logout": "Logout",
+    "login": "Login",
+    "open-menu": "Open menu"
+  }
+}

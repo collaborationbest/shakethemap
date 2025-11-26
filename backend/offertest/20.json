@@ -1,0 +1,39 @@
+{
+  "companyName": "TP Lux Travaux Publics",
+  "companyRegistrationNumber": "B904321",
+  "companyWebsite": "https://www.tplux.lu",
+  "companyAddress": "8 Rue de la Barrière, L-1258 Luxembourg",
+  "companyLogo": "https://www.tplux.lu/logo.png",
+
+  "contactRecruiterTitle": "Conducteur de travaux",
+  "recruiterFirstName": "Damien",
+  "recruiterLastName": "Peters",
+  "recruiterPhone": "+35227104567",
+
+  "title": "Ouvrier en voirie",
+  "description": "Pose de pavés, canalisations et bordures pour les chantiers publics et privés. Travail en extérieur.",
+  "numberOfPositions": 4,
+
+  "experienceRequired": 1,
+  "missionStartType": "IMMEDIATE",
+  "missionStartDate": "2025-10-31",
+  "contractType": "INTERIM",
+  "parentalLeaveReplacement": false,
+  "workLocation": "8 Rue de la Barrière, L-1258 Luxembourg",
+  "workTimeType": "FULL_TIME",
+  "hoursPerWeek": 40,
+  "remarks": "Travail en équipe, déplacements quotidiens sur chantiers.",
+
+  "qualifications": "Expérience en travaux publics",
+  "certifications": "Formation sécurité chantier",
+  "training": "Formation sur le matériel de voirie",
+  "licenses": ["AUTO"],
+  "vehicleRequired": true,
+  "sectors": ["construction"],
+
+  "luxembourgishLevel": "A",
+  "germanLevel": "A",
+  "frenchLevel": "B",
+  "englishLevel": "A",
+  "otherLanguages": ""
+}

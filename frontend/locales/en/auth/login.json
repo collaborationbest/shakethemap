@@ -1,0 +1,27 @@
+{
+  "login": {
+    "titleForm": "Sign in",
+    "descriptionForm": "Enter your login details.",
+    "googleButton": "Sign in with Google",
+    "or": "Or",
+    "email": {
+      "label": "Email",
+      "placeholder": "example@email.com",
+      "required": "Email is required",
+      "invalid": "Invalid email"
+    },
+    "password": {
+      "label": "Password",
+      "placeholder": "***************",
+      "required": "Password is required"
+    },
+    "forgotPassword": "Forgot password?",
+    "submit": "Access my account",
+    "submitLoading": "Signing in...",
+    "noAccount": "Don't have an account yet?",
+    "signup": "Sign up",
+    "error": {
+      "generic": "An error occurred during login. Please try again."
+    }
+  }
+}

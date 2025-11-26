@@ -1,0 +1,59 @@
+{
+  "PersonalInfo": {
+    "title": "Mes informations personnelles",
+    "subtitle": "Gérez vos informations de profil",
+    "first_name": "Prénom",
+    "last_name": "Nom",
+    "birth_date": "Date de naissance",
+    "phone": "Téléphone",
+    "address": "Adresse de résidence",
+    "address_placeholder": "Commencez à taper votre adresse...",
+    "loading": "Chargement...",
+    "save_in_progress": "Sauvegarde...",
+    "save_button": "Modifier les informations",
+    "delete_account": "Supprimer le compte",
+    "error_title": "Erreur",
+    "error_loading": "Impossible de charger vos informations",
+    "error_update": "Impossible de mettre à jour vos informations",
+    "success_update": "Vos informations ont été mises à jour",
+    "required_fields_message": "Veuillez remplir les champs obligatoires (prénom, nom)",
+    "password": "Mot de passe",
+    "password_placeholder": "*********",
+    "confirm_password": "Confirmer le mot de passe",
+    "confirm_password_placeholder": "*********",
+    "email": "Email",
+    "email_change_coming_soon": "a venir",
+    "change_password": "Modifier son mot de passe",
+    "current_password": "Mot de passe actuel",
+    "new_password": "Nouveau mot de passe",
+    "cancel": "Annuler",
+    "company_info": "Informations de l'entreprise",
+    "company_info_subtitle": "Gérez vos informations d'entreprise",
+    "fill_current_password": "Veuillez remplir le mot de passe actuel",
+    "password_too_short": "Le mot de passe doit contenir au moins 8 caractères",
+    "fill_new_password": "Veuillez remplir le nouveau mot de passe",
+    "fill_confirm_password": "Veuillez confirmer le nouveau mot de passe",
+    "password_mismatch": "Le mot de passe et sa confirmation ne correspondent pas",
+    "success_password_update_title": "Mot de passe mis à jour",
+    "success_password_update_description": "Votre mot de passe a été mis à jour avec succès",
+    "error_update_password_title": "Erreur lors de la mise à jour du mot de passe",
+    "error_update_password_description": "Impossible de mettre à jour votre mot de passe",
+    "update_email": "Mettre à jour l'email",
+    "delete_account_confirm_title": "Supprimer le compte",
+    "delete_account_confirm_description": "Êtes-vous sûr de vouloir supprimer votre compte ? Cette action ne peut pas être annulée.",
+    "toast": {
+      "email_change": {
+        "title": "Succès",
+        "description": "Vérifiez votre e-mail pour vérifier le changement d'e-mail"
+      },
+      "success": {
+        "title": "Succès",
+        "description": "Vos informations ont été mises à jour"
+      },
+      "error": {
+        "title": "Erreur",
+        "description": "Impossible de mettre à jour vos informations"
+      }
+    }
+  }
+}

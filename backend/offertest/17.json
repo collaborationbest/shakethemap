@@ -1,0 +1,39 @@
+{
+  "companyName": "Restaurant Le Grand Duc",
+  "companyRegistrationNumber": "B563214",
+  "companyWebsite": "https://www.legrandduc.lu",
+  "companyAddress": "2 Rue du Marché-aux-Herbes, L-1728 Luxembourg",
+  "companyLogo": "https://www.legrandduc.lu/logo.png",
+
+  "contactRecruiterTitle": "Gérant",
+  "recruiterFirstName": "Sébastien",
+  "recruiterLastName": "Lopez",
+  "recruiterPhone": "+35226121212",
+
+  "title": "Serveur en restauration",
+  "description": "Service en salle dans un restaurant gastronomique du centre-ville. Poste en intérim avec possibilité de CDI.",
+  "numberOfPositions": 2,
+
+  "experienceRequired": 1,
+  "missionStartType": "IMMEDIATE",
+  "missionStartDate": "2025-11-02",
+  "contractType": "INTERIM",
+  "parentalLeaveReplacement": false,
+  "workLocation": "2 Rue du Marché-aux-Herbes, L-1728 Luxembourg",
+  "workTimeType": "FULL_TIME",
+  "hoursPerWeek": 40,
+  "remarks": "Travail le soir et le week-end, repas sur place offerts.",
+
+  "qualifications": "Formation en hôtellerie-restauration",
+  "certifications": "Hygiène alimentaire HACCP",
+  "training": "Accueil client et service à table",
+  "licenses": [],
+  "vehicleRequired": false,
+  "sectors": ["food"],
+
+  "luxembourgishLevel": "A",
+  "germanLevel": "A",
+  "frenchLevel": "C",
+  "englishLevel": "B",
+  "otherLanguages": ""
+}

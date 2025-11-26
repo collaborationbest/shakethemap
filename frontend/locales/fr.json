@@ -1,0 +1,409 @@
+{
+  "Layout": {
+    "NavbarPublic": {
+      "logo-alt": "Logo ShakeTheMap",
+      "employer-space": "Espace entreprise",
+      "view-offers": "Voir les offres",
+      "open-main-menu": "Ouvrir le menu principal",
+      "close-main-menu": "Fermer le menu principal"
+    }
+  },
+  "MapPage": {
+    "loading": {
+      "map": "Chargement de la carte...",
+      "offers": "Chargement des offres..."
+    },
+    "location": {
+      "geolocation_not_supported": "La géolocalisation n'est pas supportée par votre navigateur",
+      "generic_error": "Erreur lors de l'obtention de votre position",
+      "permission_denied": "Accès à la géolocalisation refusé",
+      "position_unavailable": "Position non disponible",
+      "timeout": "Délai d'attente dépassé"
+    },
+    "search_in_this_area": "Rechercher dans cette zone ({count})",
+    "LocationConfirmModal": {
+      "title": "Confirmer la nouvelle position",
+      "description": "Voulez-vous définir cette nouvelle position comme votre localisation ?",
+      "cancel": "Annuler",
+      "confirm": "Confirmer"
+    },
+    "MapControls": {
+      "placeholder_search": "Rechercher...",
+      "center_title": "Recentrer sur ma position",
+      "locate_title": "Localiser ma position"
+    },
+    "OffersList": {
+      "title": "Liste des offres",
+      "empty_title": "Aucune offre visible dans cette zone",
+      "empty_desc": "Déplacez ou zoomez la carte pour voir plus d'offres",
+      "contract_default": "Contrat",
+      "no_description": "Pas de description disponible",
+      "view_offer": "Voir l'offre"
+    },
+    "OfferDetail": {
+      "title": "Détail de l'offre",
+      "published": "Publié {date}",
+      "contract_default": "Contrat",
+      "description_title": "Description du poste",
+      "no_description": "Pas de description disponible",
+      "view_full_offer": "Voir l'offre complète"
+    },
+    "InteractiveMap": {
+      "your_position": "Votre position",
+      "hold_and_drag": "Maintenez et glissez pour déplacer"
+    }
+  },
+  "Homepage": {
+    "HeroSectionCandidate": {
+      "title-main": "Emploi au Luxembourg",
+      "title-extra": "près de chez vous ou sur votre trajet",
+      "description": "Parcours la map, trouve une offre d’emploi au Luxembourg, même sans diplôme, complète ton profil et contacte directement les recruteurs",
+      "input-placeholder": "Entrez votre e-mail",
+      "button-find-job": "Trouvez un travail",
+      "button-loading": "En cours...",
+      "success-message": "✓ Merci ! Tu seras averti lors de la sortie de l'application.",
+      "waiting-list-text": "rejoins la waiting list, tu seras averti lors de la sortie de l'application",
+      "error-generic": "Une erreur est survenue. Veuillez réessayer.",
+      "error-add-waiting-list": "Erreur lors de l'ajout à la waiting list"
+    },
+    "HeroSectionPro": {
+      "title-main": "Poste ton offre, c'est gratuit !",
+      "description": "Rempli le formulaire, regarde la map et discute avec les candidats autour de toi",
+      "input-placeholder": "Entre ton email",
+      "button-loading": "En cours...",
+      "success-message": "✓ Merci ! Tu seras averti lors de la sortie de l'application.",
+      "waiting-list-text": "Rejoins la waiting list, tu seras averti lors de la sortie de l'application",
+      "error-generic": "Une erreur est survenue. Veuillez réessayer.",
+      "error-add-waiting-list": "Erreur lors de l'ajout à la waiting list"
+    },
+    "ChatSection": {
+      "title": "Discutez en temps réel avec les recruteurs",
+      "description-mobile": "Postulez en ligne et échangez directement avec les recruteurs grâce à notre messagerie instantanée.",
+      "description-desktop": "Postulez en ligne et échangez directement avec les recruteurs grâce à notre messagerie instantanée. En tant que candidat au Luxembourg, vous pouvez répondre aux offres, poser vos questions et organiser un entretien en seulement quelques messages. Notre système vous alerte dès qu'une nouvelle offre correspond à votre recherche afin que vous ne manquiez aucune opportunité d'emploi proche de chez vous.",
+      "button-signup": "S'inscrire",
+      "image-alt": "Interface de chat avec les recruteurs",
+      "alert-1-alt": "Alerte chat 1",
+      "alert-2-alt": "Alerte chat 2"
+    },
+    "SharedFaqSection": {
+      "title": "Foire aux questions",
+      "faqs": {
+        "faq-1": {
+          "question": "ShakeTheMap est-il gratuit ?",
+          "answer": "Pour les candidats à la recherche d’un travail au Luxembourg ou en zone frontalière, l’utilisation est entièrement gratuite. Vous pouvez consulter les offres d’emploi au Luxembourg, discuter directement avec les employeurs et trouver un travail sans frais. Pour les employeurs, le dépôt d’offres (ex. agent de nettoyage Luxembourg, job électricien, job temps partiel Luxembourg) est proposé à un tarif accessible, adapté à la réalité du terrain. Aucun coût caché."
+        },
+        "faq-2": {
+          "question": "Dois-je créer un compte pour utiliser ShakeTheMap ?",
+          "answer": "Oui, la création d’un compte est nécessaire pour accéder à toutes les fonctionnalités : consulter les offres d’emploi au Luxembourg, postuler ou échanger via la messagerie instantanée. L’inscription est simple, rapide, et sans engagement."
+        },
+        "faq-3": {
+          "question": "Est-ce que je dois avoir un CV pour postuler ?",
+          "answer": "Non. ShakeTheMap privilégie le contact direct pour trouver un job rapidement. Pour postuler, il suffit d’avoir un profil complété sur la plateforme et d’envoyer un message via la messagerie intégrée."
+        },
+        "faq-4": {
+          "question": "Comment fonctionne l'intelligence artificielle sur ShakeTheMap ?",
+          "answer": "ShakeTheMap intègre un assistant intelligent qui vous aide à rédiger une offre ou un profil en quelques clics, que vous soyez employeur ou candidat. Cela permet de gagner du temps et d’augmenter les chances de contacts pertinents."
+        },
+        "faq-5": {
+          "question": "Quels types de contrats trouve-t-on sur ShakeTheMap ?",
+          "answer": "Tous les formats : temps plein, temps partiel, missions ponctuelles, remplacements ou emplois durables. L’offre s’adapte à votre disponibilité et à vos besoins."
+        },
+        "faq-6": {
+          "question": "Puis-je utiliser la plateforme si je suis frontalier ?",
+          "answer": "Oui. Que vous habitiez en France, en Belgique ou en Allemagne, vous pouvez chercher un job en zone frontalière et trouver des offres au Luxembourg grâce à la carte interactive."
+        },
+        "faq-7": {
+          "question": "Dans quels secteurs ShakeTheMap est-il actif ?",
+          "answer": "La plateforme cible les métiers de terrain et de proximité : restauration, commerce, artisanat, logistique, nettoyage, bâtiment, etc., et s’ouvre progressivement à d’autres secteurs."
+        },
+        "faq-8": {
+          "question": "Comment se fait la mise en relation ?",
+          "answer": "Chaque offre est cliquable : en un clic vous pouvez démarrer une discussion via la messagerie instantanée et échanger directement avec l’employeur."
+        },
+        "faq-9": {
+          "question": "Est-ce qu'il y a un engagement à l'inscription ?",
+          "answer": "Non. L’inscription est libre, sans abonnement ni engagement. Vous pouvez tester la plateforme à votre rythme."
+        },
+        "faq-10": {
+          "question": "Que faire si je rencontre un problème sur la plateforme ?",
+          "answer": "Un support est disponible depuis votre espace utilisateur : vous pouvez nous contacter pour toute question ou signalement."
+        },
+        "faq-11": {
+          "question": "Comment trouver un emploi près de chez moi avec ShakeTheMap ?",
+          "answer": "Activez la géolocalisation ou indiquez une zone de recherche : la carte affiche en temps réel les offres et vous pouvez filtrer puis postuler ou contacter l’employeur."
+        },
+        "faq-12": {
+          "question": "Est-ce que les entreprises répondent aux candidatures ?",
+          "answer": "Oui, les employeurs reçoivent les messages et peuvent répondre rapidement via la messagerie de ShakeTheMap."
+        }
+      }
+    },
+    "Footer": {
+      "logo-alt": "ShakeTheMap",
+      "description": "ShakeTheMap propose un matching géolocalisé, ultra-intuitif, qui connecte en temps réel les petits employeurs locaux et des candidats disponibles à proximité.",
+      "contactTitle": "Contact",
+      "phone": "04 56 68 76 29",
+      "email": "contact@shakethemap.com",
+      "socialTitle": "Réseaux sociaux",
+      "socialPlaceholder": "À venir",
+      "candidateTitle": "Candidat",
+      "candidateDashboard": "Mon espace candidat",
+      "candidateMap": "Trouver un job à proximité",
+      "recruiterTitle": "Recruteur",
+      "recruiterEmployerSpace": "Espace entreprise",
+      "recruiterCreateOffer": "Déposer une offre"
+    }
+  },
+  "Auth": {
+    "Login": {
+      "title": "Se connecter",
+      "description": "Renseignez vos informations de connexion.",
+      "googleButton": "Se connecter avec Google",
+      "or": "Ou",
+      "emailLabel": "Email",
+      "emailPlaceholder": "example@email.com",
+      "emailRequired": "L'email est requis",
+      "emailInvalid": "Email invalide",
+      "passwordLabel": "Mot de passe",
+      "passwordRequired": "Le mot de passe est requis",
+      "forgotPassword": "Mot de passe oublié ?",
+      "submit": "Accéder à mon compte",
+      "submitLoading": "Connexion...",
+      "noAccount": "Vous n'avez pas encore de compte ?",
+      "signup": "Inscrivez-vous"
+    },
+    "ForgotPassword": {
+      "successTitle": "Email envoyé !",
+      "successDescription": "Si votre email existe dans notre base de données, vous recevrez un lien de récupération dans quelques minutes.",
+      "backToLogin": "Retour à la connexion",
+      "title": "Mot de passe oublié",
+      "description": "Entrez votre adresse email et nous vous enverrons un lien pour réinitialiser votre mot de passe.",
+      "emailLabel": "Email",
+      "emailPlaceholder": "example@email.com",
+      "emailRequired": "L'email est requis",
+      "emailInvalid": "Adresse email invalide",
+      "send": "Envoyer le lien",
+      "sending": "Envoi en cours...",
+      "remembered": "Vous vous souvenez de votre mot de passe ?",
+      "signin": "Se connecter"
+    },
+    "ResetPassword": {
+      "successTitle": "Mot de passe réinitialisé !",
+      "successDescription": "Votre mot de passe a été réinitialisé avec succès. Vous pouvez maintenant vous connecter avec votre nouveau mot de passe.",
+      "backToLogin": "Se connecter",
+      "invalidLinkTitle": "Lien invalide",
+      "invalidLinkDescription": "Ce lien de réinitialisation est invalide ou a expiré. Veuillez demander un nouveau lien.",
+      "requestNewLink": "Demander un nouveau lien",
+      "title": "Nouveau mot de passe",
+      "description": "Choisissez un nouveau mot de passe sécurisé pour votre compte.",
+      "newPasswordLabel": "Nouveau mot de passe",
+      "newPasswordRequired": "Le mot de passe est requis",
+      "newPasswordMinLength": "Le mot de passe doit contenir au moins 6 caractères",
+      "confirmPasswordLabel": "Confirmer le mot de passe",
+      "confirmPasswordRequired": "La confirmation est requise",
+      "confirmPasswordMismatch": "Les mots de passe ne correspondent pas",
+      "submit": "Réinitialiser le mot de passe",
+      "submitting": "Réinitialisation...",
+      "remembered": "Vous vous souvenez de votre mot de passe ?",
+      "signin": "Se connecter",
+      "missingToken": "Token manquant ou invalide",
+      "missingTokenShort": "Token manquant"
+    },
+    "Register": {
+      "title_default": "Créer un compte",
+      "title_employee": "Créer un compte candidat",
+      "title_pro": "Créer un compte professionnel",
+      "description_default": "Choisissez votre type de profil.",
+      "description_method": "Choisissez votre méthode d'inscription.",
+      "employeeCardTitle": "Je cherche du travail",
+      "employeeCardSubtitle": "Créer un profil candidat",
+      "proCardTitle": "Je suis une entreprise",
+      "proCardSubtitle": "Créer un profil recruteur",
+      "googleRegister": "Créer un compte avec Google",
+      "emailRegister": "Créer un compte avec une adresse email",
+      "changeRole": "← Changer de type de profil",
+      "alreadyHaveAccount": "Vous avez déjà un compte ?",
+      "login": "Connectez-vous",
+      "employee": {
+        "title": "Créer un compte employé",
+        "description": "Inscrivez-vous en tant qu'employé.",
+        "firstNameLabel": "Prénom",
+        "lastNameLabel": "Nom",
+        "emailLabel": "Email",
+        "addressLabel": "Adresse",
+        "passwordLabel": "Mot de passe",
+        "passwordHint": "Le mot de passe doit contenir : 8 caractères, une majuscule, un chiffre et un caractère spécial.",
+        "confirmPasswordLabel": "Confirmation du mot de passe",
+        "acceptTermsPrefix": "J'accepte les",
+        "terms": "conditions d'utilisation",
+        "and": "et la",
+        "privacy": "politique de confidentialité",
+        "submitting": "Inscription...",
+        "submit": "S'inscrire",
+        "alreadyHaveAccount": "Vous avez déjà un compte ?",
+        "login": "Connectez-vous",
+        "errors": {
+          "passwordMismatch": "Les mots de passe ne correspondent pas",
+          "acceptTerms": "Vous devez accepter les conditions d'utilisation",
+          "generic": "Une erreur est survenue pendant l'inscription"
+        }
+      },
+      "pro": {
+        "title": "Créer un compte professionnel",
+        "description": "Renseignez les informations de votre entreprise.",
+        "companyNameLabel": "Nom de l'entreprise",
+        "companyNamePlaceholder": "Mon entreprise",
+        "departmentLabel": "Département / Service",
+        "departmentPlaceholder": "Ressources humaines",
+        "contactPersonLabel": "Personne de contact",
+        "contactPersonPlaceholder": "Jean Dupont",
+        "emailLabel": "Email",
+        "emailPlaceholder": "contact@entreprise.com",
+        "phoneLabel": "Téléphone",
+        "phonePlaceholder": "01XXXXXXXX",
+        "addressLabel": "Adresse",
+        "addressPlaceholder": "123 rue de la République",
+        "cityLabel": "Ville",
+        "postcodeLabel": "Code postal",
+        "websiteLabel": "Site web",
+        "websitePlaceholder": "https://www.entreprise.com",
+        "sectorLabel": "Secteur d'activité",
+        "sectorPlaceholder": "Sélectionnez votre secteur",
+        "otherSectorLabel": "Précisez votre secteur",
+        "otherSectorPlaceholder": "Votre secteur d'activité",
+        "passwordLabel": "Mot de passe",
+        "passwordHint": "Le mot de passe doit contenir : 8 caractères, une majuscule, un chiffre et un caractère spécial.",
+        "confirmPasswordLabel": "Confirmation du mot de passe",
+        "acceptTermsPrefix": "J'accepte les",
+        "terms": "conditions d'utilisation",
+        "and": "et la",
+        "privacy": "politique de confidentialité professionnelles",
+        "submitting": "Inscription...",
+        "submit": "Créer mon compte pro",
+        "alreadyHaveAccount": "Vous avez déjà un compte ?",
+        "login": "Connectez-vous",
+        "errors": {
+          "passwordMismatch": "Les mots de passe ne correspondent pas",
+          "acceptTerms": "Vous devez accepter les conditions d'utilisation",
+          "generic": "Une erreur est survenue pendant l'inscription"
+        }
+      }
+    }
+  },
+  "CreateOffer": {
+    "title": "Diffusez votre offre d'emploi !",
+    "newToShakeTheMap": "Vous êtes nouveau sur ShakeTheMap ?",
+    "octopusGivesYou": "La pieuvre de ShakeTheMap vous donne un coup de tentacule : bénéficiez de 20 crédits offerts pour publier vos premières offres d'emploi gratuitement.",
+    "creditInfo": "10 crédit = 1 offre en ligne",
+    "createAd": "Créez votre annonce en quelques minutes. Recevez directement les candidatures sur votre messagerie.",
+    "postAJobOffer": "Déposer une offre d'emploi",
+    "mapAlt": "Carte de Paris"
+  },
+  "CreateOfferCompany": {
+    "title": "Quel est le nom de votre entreprise?",
+    "companyNameLabel": "Nom de l'entreprise",
+    "companyNamePlaceholder": "Saisissez le nom de votre entreprise",
+    "siretLabel": "SIRET de l'entreprise",
+    "siretPlaceholder": "Saisissez le SIRET de votre entreprise",
+    "legalText": "En créant votre offre, vous acceptez les <cgvLink>CGV</cgvLink> et déclarez avoir pris connaissance de la <privacyLink>politique de protection des données</privacyLink> du site shakethemap.com.",
+    "nextButton": "Suivant",
+    "mapAlt": "Carte de Paris"
+  },
+  "CreateOfferJobDetails": {
+    "title": "Quel est le poste à pourvoir ?",
+    "titleLabel": "Entrez le poste recherché*",
+    "titlePlaceholder": "Vendeur, Boulanger, Comptable",
+    "addressLabel": "Adresse du poste*",
+    "addressPlaceholder": "Indiquez l'adresse exacte du lieu de travail",
+    "workScheduleLabel": "Horaires de travail*",
+    "workSchedules": {
+      "fullTime": "Temps plein",
+      "partTime": "Temps partiel"
+    },
+    "contractTypesLabel": "Type de contrats*",
+    "contractTypes": {
+      "cdi": "CDI",
+      "cdd": "CDD",
+      "interim": "Intérim",
+      "alternance": "Alternance",
+      "stage": "Stage",
+      "freelance": "Freelance",
+      "independent": "Indépendant",
+      "franchise": "Franchise",
+      "associe": "Associé",
+      "fonctionnaire": "Fonctionnaire",
+      "stageLycee": "Stage de lycée"
+    },
+    "remunerationLabel": "Rémunération",
+    "remunerationPeriod": "Mensuellement",
+    "salaryMinLabel": "Minimum",
+    "salaryMinPlaceholder": "0",
+    "salaryMaxLabel": "Maximum",
+    "salaryMaxPlaceholder": "0",
+    "nextButton": "Suivant",
+    "mapAlt": "Carte de Paris"
+  },
+  "CreateOfferPersonal": {
+    "title": "Vos informations personnelles",
+    "description": "Renseignez vos informations personnelles.",
+    "firstNameLabel": "Prénom*",
+    "firstNamePlaceholder": "Jeane...",
+    "firstNameRequired": "Le prénom est obligatoire",
+    "firstNameMinLength": "Le prénom doit contenir au moins 2 caractères",
+    "lastNameLabel": "Nom*",
+    "lastNamePlaceholder": "Dupont...",
+    "lastNameRequired": "Le nom est obligatoire",
+    "lastNameMinLength": "Le nom doit contenir au moins 2 caractères",
+    "emailLabel": "Email*",
+    "emailPlaceholder": "jeane.dupont@email.com",
+    "emailRequired": "L'email est obligatoire",
+    "emailInvalid": "Format d'email invalide",
+    "phoneLabel": "Numéro de téléphone*",
+    "phonePlaceholder": "06XXXXXXXX",
+    "phoneRequired": "Le numéro de téléphone est obligatoire",
+    "phonePattern": "Le numéro doit contenir 10 chiffres",
+    "birthDateLabel": "Date de naissance*",
+    "birthDateRequired": "La date de naissance est obligatoire",
+    "passwordLabel": "Mot de passe*",
+    "passwordPlaceholder": "***************",
+    "passwordRequired": "Le mot de passe est obligatoire",
+    "passwordMinLength": "Le mot de passe doit contenir au moins 8 caractères",
+    "passwordPattern": "Le mot de passe doit contenir une minuscule, une majuscule, un chiffre et un caractère spécial",
+    "passwordHint": "Le mot de passe doit contenir : 8 caractères, une majuscule, un chiffre et un caractère spécial.",
+    "confirmPasswordLabel": "Confirmation du mot de passe*",
+    "confirmPasswordPlaceholder": "***************",
+    "confirmPasswordRequired": "La confirmation du mot de passe est obligatoire",
+    "passwordMismatch": "Les mots de passe ne correspondent pas",
+    "acceptTerms": "J'accepte les <termsLink>conditions d'utilisation</termsLink> et la <privacyLink>politique de confidentialité</privacyLink>.",
+    "acceptTermsRequired": "Vous devez accepter les conditions d'utilisation",
+    "nextButton": "Suivant",
+    "submittingButton": "Enregistrement...",
+    "alreadyHaveAccount": "Vous avez déjà un compte ? <loginLink>Connectez-vous</loginLink>"
+  },
+  "CreateOfferPreview": {
+    "title": "Prévisualisation de l'offre",
+    "descriptionLabel": "Description de l'offre*",
+    "descriptionPlaceholder": "Description détaillée du poste...",
+    "publishButton": "Publier l'offre",
+    "summaryTitle": "Récapitulatif",
+    "summaryDescription": "Vérifiez les informations de votre offre",
+    "titleLabel": "Poste recherché",
+    "addressLabel": "Adresse",
+    "scheduleLabel": "Horaires",
+    "contractTypeLabel": "Type de contrat",
+    "remunerationLabel": "Rémunération",
+    "salaryRange": "{min} à {max} € / mois",
+    "notSpecified": "Non spécifiée",
+    "footerText": "Vous pourrez modifier ces informations après publication"
+  },
+  "CreateOfferWriting": {
+    "title": "Rédiger l'offre",
+    "aiHelperTitle": "Besoin d'un peu d'aide pour rédiger votre offre ?",
+    "aiHelperDescription": "Le contenu va être automatiquement généré grâce à l'intelligence artificielle. Le contenu généré peut ne pas refléter les valeurs et les opinions du ShakeTheMap.",
+    "aiHelperButton": "Générer une offre d'emploi",
+    "separator": "ou",
+    "manualTitle": "Vous avez déjà rédigé votre offre d'emploi ?",
+    "manualButton": "Ajouter le contenu de mon offre",
+    "mapAlt": "Carte de Paris"
+  }
+}

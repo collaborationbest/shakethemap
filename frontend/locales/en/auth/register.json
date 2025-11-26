@@ -1,0 +1,115 @@
+{
+  "register": {
+    "titleForm": "Create an account",
+    "descriptionForm": "Choose your profile type.",
+    "title_default": "Create an account",
+    "title_employee": "Create a candidate account",
+    "title_pro": "Create a professional account",
+    "description_default": "Choose your profile type.",
+    "description_method": "Choose your sign-up method.",
+    "employeeCardTitle": "I'm looking for work",
+    "employeeCardSubtitle": "Create a candidate profile",
+    "proCardTitle": "I'm a business",
+    "proCardSubtitle": "Create a recruiter profile",
+    "googleRegister": "Create an account with Google",
+    "emailRegister": "Create an account with an email address",
+    "changeRole": "← Change profile type",
+    "alreadyHaveAccount": "Already have an account?",
+    "submit": "Sign in",
+    "submitting": "Signing up...",
+    "employee": {
+      "titleForm": "Create a candidate account",
+      "descriptionForm": "Sign up as a candidate.",
+      "firstName": {
+        "label": "First name",
+        "placeholder": "John"
+      },
+      "lastName": {
+        "label": "Last name",
+        "placeholder": "Doe"
+      },
+      "email": {
+        "label": "Email",
+        "placeholder": "john.doe@email.com"
+      },
+      "password": {
+        "label": "Password",
+        "placeholder": "***************",
+        "required": "Password is required"
+      },
+      "passwordHint": "Password must contain: 8 characters, one uppercase, one number and one special character.",
+      "confirmPassword": {
+        "label": "Confirm password",
+        "placeholder": "***************",
+        "required": "Confirm password is required"
+      },
+      "acceptTermsPrefix": "I accept the",
+      "terms": "terms of use",
+      "and": "and the",
+      "privacy": "privacy policy",
+      "submitting": "Signing up...",
+      "submit": "Sign up",
+      "alreadyHaveAccount": "Already have an account?",
+      "login": "Sign in",
+      "errors": {
+        "passwordMismatch": "Passwords do not match",
+        "acceptTerms": "You must accept the terms of use",
+        "generic": "An error occurred during sign up"
+      }
+    },
+    "pro": {
+      "titleForm": "Create a professional account",
+      "descriptionForm": "Fill in your company information.",
+      "companyNameLabel": "Company name",
+      "companyNamePlaceholder": "My company",
+      "departmentLabel": "Department / Team",
+      "departmentPlaceholder": "Human Resources",
+      "contactPersonLabel": "Contact person",
+      "contactPersonPlaceholder": "Jean Dupont",
+      "emailLabel": "Email",
+      "emailPlaceholder": "contact@company.com",
+      "phoneLabel": "Phone",
+      "phonePlaceholder": "01XXXXXXXX",
+      "addressLabel": "Address",
+      "addressPlaceholder": "123 rue de la République",
+      "cityLabel": "City",
+      "cityPlaceholder": "City",
+      "postcodeLabel": "Postcode",
+      "postcodePlaceholder": "Postcode",
+      "websiteLabel": "Website",
+      "websitePlaceholder": "https://www.company.com",
+      "sectorLabel": "Sector",
+      "sectorPlaceholder": "Select your sector",
+      "otherSectorLabel": "Other sector",
+      "otherSectorPlaceholder": "Your sector",
+      "passwordLabel": "Password",
+      "passwordHint": "Password must contain: 8 characters, one uppercase, one number and one special character.",
+      "confirmPasswordLabel": "Confirm password",
+      "acceptTermsPrefix": "I accept the",
+      "terms": "terms of use",
+      "and": "and the",
+      "privacy": "professional privacy policy",
+      "submitting": "Signing up...",
+      "submit": "Create my pro account",
+      "alreadyHaveAccount": "Already have an account?",
+      "login": "Sign in",
+      "errors": {
+        "passwordMismatch": "Passwords do not match",
+        "acceptTerms": "You must accept the terms of use",
+        "generic": "An error occurred during sign up"
+      }
+    },
+    "choice": {
+      "titleForm": "Create an account",
+      "descriptionForm": "Choose your profile type.",
+      "employee": "I'm looking for work",
+      "pro": "I'm a business",
+      "employeeCardTitle": "I'm looking for work",
+      "employeeCardSubtitle": "Create a candidate profile",
+      "proCardTitle": "I'm a business",
+      "proCardSubtitle": "Create a recruiter profile",
+      "login": "Sign in",
+      "alreadyHaveAccount": "Already have an account?"
+    }
+  }
+}

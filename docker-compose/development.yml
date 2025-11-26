@@ -1,0 +1,82 @@
+services:
+  backend:
+    platform: linux/amd64
+    build: ../backend
+    ports:
+      - "5000:5000"
+    command: npm run start:dev
+    volumes:
+      - backend-node-modules:/app/node_modules
+    depends_on:
+      - db
+    environment:
+      - LOG_LEVEL=error
+    env_file:
+      - ../.env.development
+    stdin_open: true
+    tty: true
+    develop:
+      watch:
+        # Sync all backend files (NestJS handles hot reload)
+        - action: sync
+          path: ../backend
+          target: /app
+          ignore:
+            - node_modules/
+            - dist/
+        # Restart when package.json changes (new dependencies)
+        - action: sync+restart
+          path: ../backend/package.json
+          target: /app/package.json
+        # Rebuild if Dockerfile changes
+        - action: rebuild
+          path: ../backend/Dockerfile
+
+  frontend:
+    platform: linux/amd64
+    build: ../frontend
+    ports:
+      - "3000:3000"
+    volumes:
+      - frontend-node-modules:/app/node_modules
+      - /app/.next
+    command: npm run dev
+    environment:
+      - NEXT_TELEMETRY_DISABLED=1
+      - NEXT_SERVER_API_URL=http://backend:5000
+    env_file:
+      - ../.env.development
+    develop:
+      watch:
+        # Sync all frontend files (Next.js handles HMR)
+        - action: sync
+          path: ../frontend
+          target: /app
+          ignore:
+            - node_modules/
+            - .next/
+        # Restart when package.json changes (new dependencies)
+        - action: sync+restart
+          path: ../frontend/package.json
+          target: /app/package.json
+        # Rebuild if Dockerfile changes
+        - action: rebuild
+          path: ../frontend/Dockerfile
+
+  db:
+    platform: linux/amd64
+    image: mysql:8.0.43
+    ports:
+      - "3350:3306"
+    environment:
+      MYSQL_ROOT_PASSWORD: password
+      MYSQL_DATABASE: shakethemap
+      MYSQL_USER: shakethemap
+      MYSQL_PASSWORD: password
+    volumes:
+      - shakethemap-staging-db-data:/var/lib/mysql
+
+volumes:
+  shakethemap-staging-db-data:
+  backend-node-modules:
+  frontend-node-modules:

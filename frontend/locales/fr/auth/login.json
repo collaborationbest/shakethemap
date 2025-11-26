@@ -1,0 +1,27 @@
+{
+  "login": {
+    "titleForm": "Se connecter",
+    "descriptionForm": "Renseignez vos informations de connexion.",
+    "googleButton": "Se connecter avec Google",
+    "or": "Ou",
+    "email": {
+      "label": "Email",
+      "placeholder": "example@email.com",
+      "required": "L'email est requis",
+      "invalid": "L'email est invalide"
+    },
+    "password": {
+      "label": "Mot de passe",
+      "placeholder": "***************",
+      "required": "Le mot de passe est requis"
+    },
+    "forgotPassword": "Mot de passe oublié ?",
+    "submit": "Accéder à mon compte",
+    "submission": "Connexion...",
+    "noAccount": "Vous n'avez pas encore de compte ?",
+    "signup": "Inscrivez-vous",
+    "error": {
+      "generic": "Une erreur est survenue lors de la connexion. Veuillez réessayer."
+    }
+  }
+}

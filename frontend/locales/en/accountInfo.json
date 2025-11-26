@@ -1,0 +1,28 @@
+{
+  "AccountInfo": {
+    "title": "Account",
+    "subtitle": "Manage your email and password",
+    "email_section_title": "Email address",
+    "email_label": "Email",
+    "email_send_in_progress": "Sending...",
+    "email_request_button": "Request email change",
+    "email_sent_title": "Email sent",
+    "email_sent_description": "A verification email has been sent to your new address. Click the link to confirm the change.",
+    "password_section_title": "Password",
+    "new_password_label": "New password",
+    "confirm_password_label": "Confirm password",
+    "change_password_button": "Change password",
+    "changing_password": "Changing...",
+    "password_success_message": "Password changed successfully",
+    "loading": "Loading...",
+    "error_title": "Error",
+    "error_loading": "Unable to load your information",
+    "error_generic": "An error occurred",
+    "error_email_send": "Unable to send verification email",
+    "error_password_update": "Unable to change your password",
+    "validation_email_required": "Please enter a new email",
+    "validation_password_fields": "Please fill in all password fields",
+    "validation_password_mismatch": "Passwords do not match",
+    "validation_password_too_short": "Password must contain at least 8 characters"
+  }
+}

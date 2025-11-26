@@ -1,0 +1,64 @@
+{
+  "chat": {
+    "list": {
+      "title": "Messages",
+      "empty": "Aucune conversation"
+    },
+    "item": {
+      "user_placeholder": "Utilisateur",
+      "no_message": "Aucun message",
+      "closed": "Conversation fermée"
+    },
+    "interface": {
+      "not_found_title": "Conversation non trouvée",
+      "not_found_description": "Cette conversation n'existe pas ou vous n'y avez pas accès.",
+      "input_placeholder": "Tapez votre message..."
+    },
+    "empty_state": {
+      "title": "Aucune conversation",
+      "description": "Découvrez de nouvelles opportunités et commencez à échanger avec des recruteurs.",
+      "cta": "Voir les offres"
+    },
+    "header": {
+      "user_placeholder": "Candidat",
+      "status": {
+        "waiting_for_approval": "En attente d'approbation",
+        "open": "Conversation active",
+        "closed": "Conversation fermée",
+        "unknown": "Statut inconnu"
+      },
+      "view_offer_title": "Voir l'offre d'emploi",
+      "view_offer_label": "Voir l'offre",
+      "view_profile_title": "Voir le profil du candidat",
+      "view_profile_label": "Profil"
+    },
+    "employee_waiting": {
+      "title": "En attente d'approbation",
+      "description": "Votre message a été envoyé et est en attente d'approbation par le recruteur. Vous recevrez une notification dès qu'il sera approuvé.",
+      "info_title": "Conseil",
+      "info_text": "Vous pouvez continuer à consulter les autres offres d'emploi pendant l'attente.",
+      "status_waiting": "Statut: En attente"
+    },
+    "pro_waiting": {
+      "title": "Conversation en attente d'approbation",
+      "description": "Un candidat souhaite entrer en contact avec vous. Vous pouvez approuver cette conversation pour commencer l'échange ou l'archiver si elle ne vous intéresse pas.",
+      "info_title": "Action requise",
+      "info_text": "Cette conversation restera en attente jusqu'à ce que vous preniez une décision.",
+      "approve": "Approuver la conversation",
+      "archive": "Archiver",
+      "status_waiting": "Statut: En attente de votre décision"
+    },
+    "empty_state_pro": {
+      "title": "Aucune conversation",
+      "description": "Découvrez de nouvelles opportunités et commencez à échanger avec des candidats.",
+      "info_title": "Conseil",
+      "info_text": "Vous recevrez une notification dès qu'un candidat sera intéressé par votre offre.",
+      "status_none": "Statut: Aucune conversation"
+    },
+    "messages": {
+      "loading": "Chargement des messages...",
+      "error": "Erreur",
+      "empty_subtitle": "Soyez le premier à envoyer un message !"
+    }
+  }
+}

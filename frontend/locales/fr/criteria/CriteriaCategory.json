@@ -1,0 +1,46 @@
+{
+	"CriteriaCategory": {
+		"sectors": [
+			{
+				"id": "food",
+				"title": "Restauration, hôtellerie et soins"
+			},
+			{
+				"id": "healthcare",
+				"title": "Santé et soins personnels"
+			},
+			{
+				"id": "fashion",
+				"title": "Mode, artisanat et communication"
+			},
+			{
+				"id": "mechanics",
+				"title": "Métallurgie, mécanique et automobile"
+			},
+			{
+				"id": "multimedia",
+				"title": "Multimédia, divertissement et divers"
+			},
+			{
+				"id": "construction",
+				"title": "Construction et travaux publics"
+			},
+			{
+				"id": "maintenance",
+				"title": "Maintenance, entretien et espaces verts"
+			},
+			{
+				"id": "financial",
+				"title": "Services financiers"
+			},
+			{
+				"id": "legal",
+				"title": "Juridique et audit"
+			},
+			{
+				"id": "it",
+				"title": "IT"
+			}
+		]
+	}
+}

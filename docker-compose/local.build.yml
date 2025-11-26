@@ -1,0 +1,40 @@
+services:
+  build-backend:
+    build:
+      context: ../backend
+      dockerfile: Dockerfile.staging
+    ports:
+      - '5050:5000'
+    depends_on:
+      build-db:
+        condition: service_healthy
+    env_file:
+      - ../.env.staging
+
+  build-frontend:
+    build:
+      context: ../frontend
+      dockerfile: Dockerfile.staging
+      args:
+        NEXT_PUBLIC_API_URL: ${NEXT_PUBLIC_API_URL}
+        NEXT_PUBLIC_FRONTEND_URL: ${NEXT_PUBLIC_FRONTEND_URL}
+    ports:
+      - '3100:3000'
+    env_file:
+      - ../.env.staging
+
+  build-db:
+    image: mysql:8.0
+    ports:
+      - '3350:3306'
+    environment:
+      MYSQL_ROOT_PASSWORD: password
+      MYSQL_DATABASE: shakethemap
+    volumes:
+      - ../mysql-data-staging:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-ppassword"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+      start_period: 30s

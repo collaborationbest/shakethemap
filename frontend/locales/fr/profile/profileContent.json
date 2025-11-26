@@ -1,0 +1,108 @@
+{
+  "profileContent": {
+    "photoUpload": {
+      "errorTitle": "Erreur",
+      "errorInvalidType": "Seules les images sont acceptées",
+      "errorMaxSize": "La taille maximale est de 5 Mo",
+      "changePhotoTitle": "Changer la photo"
+    },
+    "toast": {
+      "successTitle": "Succès",
+      "successDescription": "Profil mis à jour avec succès",
+      "errorTitle": "Erreur",
+      "errorDescription": "Impossible de mettre à jour le profil"
+    },
+    "navigation": {
+      "viewPublicProfile": "Voir le profil public"
+    },
+    "profileHeader": {
+      "yearsOfExperience": "années d'expérience",
+      "addYearsOfExperience": "Ajoutez vos années d'expérience",
+      "diplomaLabel": "Diplôme:",
+      "addDiploma": "Ajoutez votre diplôme"
+    },
+    "modals": {
+      "editName": {
+        "title": "Modifier le nom",
+        "description": "Modifiez votre prénom et nom",
+        "firstNameLabel": "Prénom",
+        "firstNamePlaceholder": "Votre prénom",
+        "lastNameLabel": "Nom",
+        "lastNamePlaceholder": "Votre nom"
+      },
+      "editExperience": {
+        "titleEdit": "Modifier l'expérience",
+        "titleAdd": "Ajouter l'expérience",
+        "description": "Indiquez votre nombre d'années d'expérience",
+        "label": "Années d'expérience",
+        "placeholder": "Ex: 5"
+      },
+      "editDiploma": {
+        "titleEdit": "Modifier le diplôme",
+        "titleAdd": "Ajouter le diplôme",
+        "description": "Indiquez votre diplôme",
+        "label": "Diplôme"
+      },
+      "editDescription": {
+        "title": "Modifier la description",
+        "description": "Décrivez-vous en quelques lignes",
+        "label": "Description publique"
+      },
+      "editMotivations": {
+        "title": "Modifier les motivations",
+        "description": "Qu'est-ce qui vous motive ?",
+        "label": "Motivations"
+      },
+      "editStrengths": {
+        "title": "Modifier les points forts",
+        "description": "Quels sont vos points forts ?",
+        "label": "Points forts"
+      },
+      "editBackground": {
+        "title": "Modifier le parcours",
+        "description": "Décrivez votre parcours professionnel",
+        "label": "Parcours professionnel"
+      },
+      "editSkills": {
+        "title": "Modifier les compétences",
+        "description": "Listez vos compétences",
+        "label": "Compétences"
+      },
+      "editExpectations": {
+        "title": "Modifier les attentes",
+        "description": "Quelles sont vos attentes ?",
+        "label": "Attentes"
+      },
+      "fieldPlaceholder": "Entrez {field}"
+    },
+    "sections": {
+      "description": {
+        "title": "Description",
+        "placeholder": "Ajoutez une description pour vous présenter aux recruteurs"
+      },
+      "motivations": {
+        "title": "Motivations",
+        "placeholder": "Partagez ce qui vous motive dans votre recherche"
+      },
+      "strengths": {
+        "title": "Points forts",
+        "placeholder": "Mettez en avant vos qualités et compétences principales"
+      },
+      "background": {
+        "title": "Parcours professionnel",
+        "placeholder": "Décrivez votre parcours professionnel"
+      },
+      "skills": {
+        "title": "Compétences",
+        "placeholder": "Listez vos compétences principales"
+      },
+      "expectations": {
+        "title": "Attentes",
+        "placeholder": "Décrivez vos attentes pour votre prochain poste"
+      }
+    },
+    "common": {
+      "modify": "Modifier"
+    }
+  }
+}

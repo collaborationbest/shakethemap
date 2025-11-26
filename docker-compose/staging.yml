@@ -1,0 +1,28 @@
+version: '3.8'
+
+services:
+  shakethemap-backend:
+    image: guillaumeschaffer/shakethemap-backend:staging
+    ports:
+      - '5050:5000' 
+    depends_on:
+      - shakethemap-db
+    env_file:
+      - ../.env.staging
+
+  shakethemap-frontend:
+    image: guillaumeschaffer/shakethemap-frontend:staging
+    ports:
+      - '3100:3000' 
+    env_file:
+      - ../.env.staging
+
+  shakethemap-db:
+    image: mysql:8.0
+    ports:
+      - '3350:3306'
+    environment:
+      MYSQL_ROOT_PASSWORD: password
+      MYSQL_DATABASE: shakethemap
+    volumes:
+      - ../mysql-data:/var/lib/mysql

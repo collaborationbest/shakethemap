@@ -1,0 +1,39 @@
+{
+  "companyName": "GreenLux Jardins",
+  "companyRegistrationNumber": "B812398",
+  "companyWebsite": "https://www.greenlux.lu",
+  "companyAddress": "4 Rue du Cimetière, L-3368 Leudelange",
+  "companyLogo": "https://www.greenlux.lu/logo.png",
+
+  "contactRecruiterTitle": "Chef d’équipe",
+  "recruiterFirstName": "Antoine",
+  "recruiterLastName": "Schmit",
+  "recruiterPhone": "+35226335412",
+
+  "title": "Jardinier paysagiste",
+  "description": "Entretien d’espaces verts, taille, tonte et plantations pour des clients privés et publics.",
+  "numberOfPositions": 2,
+
+  "experienceRequired": 1,
+  "missionStartType": "IMMEDIATE",
+  "missionStartDate": "2025-10-29",
+  "contractType": "INTERIM",
+  "parentalLeaveReplacement": false,
+  "workLocation": "4 Rue du Cimetière, L-3368 Leudelange",
+  "workTimeType": "FULL_TIME",
+  "hoursPerWeek": 40,
+  "remarks": "Travail en extérieur toute l’année, équipement fourni.",
+
+  "qualifications": "CAP ou expérience en espaces verts",
+  "certifications": "Formation utilisation machines thermiques (atout)",
+  "training": "Formation sécurité et environnement",
+  "licenses": ["AUTO"],
+  "vehicleRequired": true,
+  "sectors": ["maintenance"],
+
+  "luxembourgishLevel": "A",
+  "germanLevel": "A",
+  "frenchLevel": "B",
+  "englishLevel": "A",
+  "otherLanguages": ""
+}

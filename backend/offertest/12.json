@@ -1,0 +1,39 @@
+{
+  "companyName": "GreenLux Jardinage",
+  "companyRegistrationNumber": "B903214",
+  "companyWebsite": "https://www.greenlux.lu",
+  "companyAddress": "2 Rue de la Forêt, L-3555 Dudelange",
+  "companyLogo": "https://www.greenlux.lu/logo.png",
+
+  "contactRecruiterTitle": "Chef d’équipe espaces verts",
+  "recruiterFirstName": "Damien",
+  "recruiterLastName": "Feltgen",
+  "recruiterPhone": "+35226881234",
+
+  "title": "Jardinier paysagiste",
+  "description": "Entretien d’espaces verts, tonte, taille et plantation. Travaux saisonniers sur tout le territoire.",
+  "numberOfPositions": 2,
+
+  "experienceRequired": 1,
+  "missionStartType": "IMMEDIATE",
+  "missionStartDate": "2025-11-02",
+  "contractType": "INTERIM",
+  "parentalLeaveReplacement": false,
+  "workLocation": "2 Rue de la Forêt, L-3555 Dudelange",
+  "workTimeType": "FULL_TIME",
+  "hoursPerWeek": 40,
+  "remarks": "Travail en extérieur, équipements fournis.",
+
+  "qualifications": "Formation horticole ou expérience équivalente",
+  "certifications": "Permis de tondeuse autoportée (atout)",
+  "training": "Formation sécurité espaces verts",
+  "licenses": ["AUTO"],
+  "vehicleRequired": true,
+  "sectors": ["maintenance"],
+
+  "luxembourgishLevel": "A",
+  "germanLevel": "A",
+  "frenchLevel": "B",
+  "englishLevel": "A",
+  "otherLanguages": ""
+}

@@ -1,0 +1,36 @@
+{
+  "recruiterOffers": {
+    "title": "My Published Offers",
+    "subtitle": "Manage all your job offers",
+    "loading": "Loading offers...",
+    "error": "Error",
+    "no_offers": "No offers created yet",
+    "no_offers_description": "Create your first job offer!",
+    "table": {
+      "offer": "Offer",
+      "company": "Company",
+      "published_on": "Published on",
+      "contract": "Contract",
+      "status": "Status",
+      "actions": "Actions"
+    },
+    "card": {
+      "company": "Company:",
+      "contract": "Contract:",
+      "published_on": "Published on:",
+      "status": "Status:"
+    },
+    "status": {
+      "active": "Active",
+      "paused": "Paused",
+      "expired": "Expired",
+      "draft": "Draft"
+    },
+    "actions": {
+      "view_offer": "View offer",
+      "pause_offer": "Pause",
+      "resume_offer": "Resume"
+    },
+    "not_specified": "Not specified"
+  }
+}

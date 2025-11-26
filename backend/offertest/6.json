@@ -1,0 +1,39 @@
+{
+  "companyName": "ElectroLux Services",
+  "companyRegistrationNumber": "B874221",
+  "companyWebsite": "https://www.electroluxservices.lu",
+  "companyAddress": "10 Rue du Stade, L-4325 Esch-sur-Alzette",
+  "companyLogo": "https://www.electroluxservices.lu/logo.png",
+
+  "contactRecruiterTitle": "Chef d’équipe",
+  "recruiterFirstName": "Romain",
+  "recruiterLastName": "Zimmer",
+  "recruiterPhone": "+35226501245",
+
+  "title": "Aide électricien",
+  "description": "Assister les électriciens sur les chantiers résidentiels et industriels. Passage de câbles et montage de tableaux.",
+  "numberOfPositions": 3,
+
+  "experienceRequired": 0,
+  "missionStartType": "IMMEDIATE",
+  "missionStartDate": "2025-10-27",
+  "contractType": "INTERIM",
+  "parentalLeaveReplacement": false,
+  "workLocation": "10 Rue du Stade, L-4325 Esch-sur-Alzette",
+  "workTimeType": "FULL_TIME",
+  "hoursPerWeek": 40,
+  "remarks": "Équipement de sécurité fourni, permis B obligatoire.",
+
+  "qualifications": "Formation de base en électricité",
+  "certifications": "Habilitation électrique souhaitée",
+  "training": "Formation interne sur la sécurité",
+  "licenses": ["AUTO"],
+  "vehicleRequired": true,
+  "sectors": ["construction"],
+
+  "luxembourgishLevel": "A",
+  "germanLevel": "A",
+  "frenchLevel": "B",
+  "englishLevel": "A",
+  "otherLanguages": ""
+}

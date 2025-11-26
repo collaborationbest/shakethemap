@@ -1,0 +1,19 @@
+{
+  "getDaysAgo": {
+    "today": "Today",
+    "one": "1 day ago",
+    "other": "{count} days ago"
+  },
+  "formatSalary": {
+    "to_negotiate": "Salary to be negotiated",
+    "yearly": "/year",
+    "monthly": "/month",
+    "daily": "/day",
+    "from": "From {amount}",
+    "up_to": "Up to {amount}",
+    "range": "{min} - {max}"
+  },
+  "formatAddress": {
+    "not_specified": "Address not specified"
+  }
+}

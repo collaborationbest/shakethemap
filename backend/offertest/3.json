@@ -1,0 +1,39 @@
+{
+  "companyName": "LuxFood Production",
+  "companyRegistrationNumber": "B308765",
+  "companyWebsite": "https://www.luxfood.lu",
+  "companyAddress": "Parc Industriel, 11 Rue de l’Industrie, L-3895 Foetz",
+  "companyLogo": "https://www.luxfood.lu/logo.png",
+
+  "contactRecruiterTitle": "Chef d’équipe production",
+  "recruiterFirstName": "Sonia",
+  "recruiterLastName": "Hubert",
+  "recruiterPhone": "+35258234490",
+
+  "title": "Ouvrier agroalimentaire",
+  "description": "Travail sur ligne de production alimentaire (conditionnement, contrôle qualité, emballage).",
+  "numberOfPositions": 5,
+
+  "experienceRequired": 0,
+  "missionStartType": "IMMEDIATE",
+  "missionStartDate": "2025-10-26",
+  "contractType": "INTERIM",
+  "parentalLeaveReplacement": false,
+  "workLocation": "Parc Industriel, 11 Rue de l’Industrie, L-3895 Foetz",
+  "workTimeType": "FULL_TIME",
+  "hoursPerWeek": 40,
+  "remarks": "Travail posté (2x8) avec primes d’équipe",
+
+  "qualifications": "Aucune qualification requise",
+  "certifications": "Formation hygiène HACCP (souhaitée)",
+  "training": "Formation interne assurée",
+  "licenses": [],
+  "vehicleRequired": true,
+  "sectors": ["food"],
+
+  "luxembourgishLevel": "A",
+  "germanLevel": "A",
+  "frenchLevel": "B",
+  "englishLevel": "NA",
+  "otherLanguages": ""
+}
