@@ -19,7 +19,7 @@ Monorepo fullstack avec :
 
 ```bash
 git clone https://github.com/collaborationbest/shakethemap.git
-cd ton-projet
+cd shakethemap
 docker compose -f .\docker-compose\development.yml up --build
 
 docker compose -f docker-compose/development.yml up
